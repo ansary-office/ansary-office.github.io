@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://ansary-office.github.io/sitemap.xml
