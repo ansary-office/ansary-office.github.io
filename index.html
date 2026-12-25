@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<!-- ==========================================================================
+  مكتب الأنصاري للخدمات الإلكترونية | Ansary Office  -  index.html
+
+  القيم اللي بتتغير في الملف ده كلها هنا:
+
+    1) SITE_URL     = https://ansary-office.github.io/
+    2) CHANNEL_URL  = https://t.me/AnsaryOffice_Services
+    3) QUREO_BOT    = https://t.me/AnsaryOffice_QUREO_bot
+    4) PHONE        = 01113487199   (اتصال + واتساب + تليجرام)
+
+  الأماكن اللي بتتكرر فيها: <link rel="canonical">، وسم og:url،
+  بيانات JSON-LD، أزرار الصفحة، والفوتر.
+  العنوان مش مكتوب في الصفحة. مكانه محدد في الفوتر لو حبيت تضيفه.
+  ========================================================================== -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a1a29">
+<title>حل منصة كويرو Qureo و SPX | مكتب الأنصاري للخدمات الإلكترونية</title>
+<meta name="description" content="حل منصة كويرو Qureo و SPX لأولى وتانية ثانوي والثانوي الفني واللغات، مع الطباعة وتجهيز الملفات والوكالة الإلكترونية. محاولة مجانية.">
+<meta name="keywords" content="حل منصة كويرو, منصة كويرو, Qureo, حل منصة Qureo, SPX, الثقافة المالية SPX, أولى ثانوي, تانية ثانوي, ثانوي فني, مدارس اللغات, Python, JavaScript, الدرجة الكاملة, محاولة مجانية, حل المنصات التعليمية, مكتب الأنصاري, Ansary Office, خدمات الطباعة, تجهيز الملفات, الوكالة الإلكترونية, مصر">
+<meta name="author" content="مكتب الأنصاري للخدمات الإلكترونية">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="google" content="notranslate">
+<link rel="canonical" href="https://ansary-office.github.io/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="مكتب الأنصاري للخدمات الإلكترونية">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:title" content="حل منصة كويرو Qureo و SPX | مكتب الأنصاري للخدمات الإلكترونية">
+<meta property="og:description" content="حل منصة كويرو Qureo و SPX لأولى وتانية ثانوي والثانوي الفني واللغات، مع الطباعة وتجهيز الملفات والوكالة الإلكترونية. محاولة مجانية.">
+<meta property="og:url" content="https://ansary-office.github.io/">
+<meta property="og:image" content="https://ansary-office.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="مكتب الأنصاري للخدمات الإلكترونية: حل منصة كويرو Qureo و SPX">
+
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="حل منصة كويرو Qureo و SPX | مكتب الأنصاري للخدمات الإلكترونية">
+<meta name="twitter:description" content="حل منصة كويرو Qureo و SPX لأولى وتانية ثانوي والثانوي الفني واللغات، مع الطباعة وتجهيز الملفات والوكالة الإلكترونية. محاولة مجانية.">
+<meta name="twitter:image" content="https://ansary-office.github.io/og-image.png">
+
+<style>
+/* ===== الخطوط: ملفات مستضافة جنب index.html في نفس الفولدر ===== */
+@font-face{font-family:"Hail Elastic";src:url("Hail-Elastic-Light.ttf") format("truetype");
+  font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Parastoo";src:url("Parastoo-Bold.ttf") format("truetype");
+  font-weight:400 700;font-style:normal;font-display:swap}
+@font-face{font-family:"Liftaswash";src:url("Liftaswash-Regular.otf") format("opentype");
+  font-weight:100 900;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --ink:#0a1a29;--ink2:#123049;--accent:#0fa377;--accent2:#0c8a64;
+  --paper:#fff;--soft:#f3f7f9;--line:#e2eaef;--text:#14232f;--muted:#556a78;
+  --radius:18px;--shadow:0 1px 2px rgba(10,26,41,.05),0 14px 30px -20px rgba(10,26,41,.45);
+  --font-body:"Parastoo","Segoe UI",Tahoma,"Noto Sans Arabic",Arial,sans-serif;
+  --font-display:"Hail Elastic","Parastoo","Segoe UI",Tahoma,Arial,sans-serif;
+  --font-accent:"Liftaswash","Hail Elastic","Parastoo",serif;
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;font-family:var(--font-body);
+  background:var(--soft);color:var(--text);line-height:1.85;font-size:17px;
+  -webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:var(--accent2)}
+:focus-visible{outline:3px solid #0fa377;outline-offset:3px;border-radius:6px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;inset-inline-start:-9999px;top:8px;background:#fff;color:var(--ink);
+  padding:10px 16px;border-radius:10px;z-index:99;font-weight:700}
+.skip:focus{inset-inline-start:8px}
+
+/* header */
+.site-header{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 0}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink)}
+.brand-mark{width:42px;height:42px;border-radius:13px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--ink2),var(--accent));color:#fff;
+  display:grid;place-items:center;font-weight:800;font-size:20px;line-height:1}
+.brand-text{display:flex;flex-direction:column;line-height:1.3}
+.brand-text b{font-size:15px;font-weight:800}
+.brand-text span{font-size:11.5px;color:var(--muted);letter-spacing:.6px;direction:ltr;text-align:right}
+.header-cta{display:none;font-size:14.5px;font-weight:700;text-decoration:none;color:#fff;
+  background:linear-gradient(135deg,#12b184,var(--accent2));padding:10px 18px;border-radius:12px}
+@media(min-width:640px){.header-cta{display:inline-block}}
+
+/* hero */
+.hero{position:relative;overflow:hidden;color:#fff;padding:clamp(40px,6.5vw,80px) 0 clamp(44px,6.5vw,84px);
+  background:radial-gradient(115% 120% at 88% 0%,#164564 0%,var(--ink) 58%,#06111c 100%)}
+.hero::after{content:"";position:absolute;width:460px;height:460px;border-radius:50%;
+  background:radial-gradient(circle,rgba(15,163,119,.30),transparent 66%);top:-150px;left:-130px;pointer-events:none}
+.hero-inner{position:relative;z-index:1;max-width:780px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;margin:0 0 18px;padding:6px 15px;border-radius:999px;
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.20);color:#d9f2e8;font-size:13.5px}
+h1{margin:0 0 16px;font-size:clamp(1.7rem,4.6vw,3rem);line-height:1.38;font-weight:800;letter-spacing:-.2px}
+.lead{margin:0 0 26px;font-size:clamp(1rem,2.2vw,1.13rem);color:#c6dbe8;max-width:62ch}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px;
+  padding:13px 24px;border-radius:14px;font-weight:700;font-size:16px;text-decoration:none;
+  transition:transform .15s ease,box-shadow .15s ease,background .15s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:linear-gradient(135deg,#12b184,var(--accent2));color:#fff;
+  box-shadow:0 12px 26px -14px rgba(15,163,119,.95)}
+.btn-ghost{background:rgba(255,255,255,.07);color:#fff;border:1px solid rgba(255,255,255,.38)}
+.hero-note{margin:18px 0 0;font-size:13.5px;color:#9fb8c8}
+.hero-tel{color:#8ee7c8;font-weight:700;text-decoration:none}
+.hero-tel:hover{text-decoration:underline}
+
+/* sections */
+.section{padding:clamp(38px,5.5vw,70px) 0}
+.section-head{max-width:730px;margin:0 auto clamp(24px,4vw,40px);text-align:center}
+h2{margin:0 0 10px;font-size:clamp(1.35rem,3.2vw,2.05rem);line-height:1.42;font-weight:800;color:var(--ink)}
+.section-head p{margin:0;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:18px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px 24px;box-shadow:var(--shadow)}
+.card h3{margin:0 0 8px;font-size:1.1rem;color:var(--ink);font-weight:800}
+.card p{margin:0;color:var(--muted);font-size:15.5px}
+.card a{font-size:14.5px;font-weight:700;text-decoration:none;display:inline-block;margin-top:12px}
+.card a:hover{text-decoration:underline}
+.icon{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  background:#e9f6f1;color:var(--accent2);margin-bottom:14px}
+.icon svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.9;
+  stroke-linecap:round;stroke-linejoin:round}
+
+/* qureo */
+.qureo{background:var(--paper);border:1px solid var(--line);border-radius:24px;
+  padding:clamp(22px,4vw,44px);box-shadow:var(--shadow)}
+.qureo-grid{display:grid;gap:28px}
+@media(min-width:830px){.qureo-grid{grid-template-columns:1.1fr .9fr;gap:42px;align-items:start}}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px;padding:0;list-style:none}
+.chips li{background:#eff6f9;border:1px solid #dae8f0;color:#24506c;font-size:13.5px;
+  padding:5px 13px;border-radius:999px;font-weight:500}
+.qureo p{color:var(--muted);margin:0 0 14px;font-size:15.8px}
+.qureo p b{color:var(--ink);font-weight:800}
+.steps{list-style:none;margin:0;padding:0}
+.steps li{position:relative;padding-inline-start:46px;margin-bottom:18px;color:var(--muted);font-size:15.4px}
+.steps li::before{position:absolute;inset-inline-start:0;top:3px;width:30px;height:30px;border-radius:50%;
+  background:var(--ink);color:#fff;display:grid;place-items:center;font-size:14px;font-weight:700}
+.steps li:nth-child(1)::before{content:"1"}
+.steps li:nth-child(2)::before{content:"2"}
+.steps li:nth-child(3)::before{content:"3"}
+.steps li b{display:block;color:var(--ink);font-weight:800;margin-bottom:1px}
+.trial{margin-top:20px;display:flex;align-items:center;gap:10px;background:#eafaf3;
+  border:1px solid #bfe9d8;border-radius:14px;padding:14px 16px;color:#0b6a4c;font-size:14.8px;font-weight:600}
+.trial svg{width:22px;height:22px;flex:0 0 auto;fill:none;stroke:currentColor;stroke-width:2;
+  stroke-linecap:round;stroke-linejoin:round}
+
+/* faq */
+.faq{max-width:820px;margin:0 auto}
+details{background:var(--paper);border:1px solid var(--line);border-radius:14px;
+  margin-bottom:10px;box-shadow:var(--shadow)}
+summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:14px;
+  padding:17px 20px;font-weight:700;color:var(--ink);font-size:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:23px;line-height:1;color:var(--accent2);font-weight:700;flex:0 0 auto}
+details[open] summary::after{content:"\2212"}
+details[open] summary{color:var(--accent2)}
+details .answer{margin:0;padding:0 20px 20px;color:var(--muted);font-size:15.5px}
+
+/* footer */
+.site-footer{background:var(--ink);color:#bfd3e0;padding:44px 0 26px;margin-top:10px}
+.footer-grid{display:flex;flex-wrap:wrap;gap:26px;justify-content:space-between;align-items:flex-start}
+.site-footer a{color:#dcf3e9;text-decoration:none}
+.site-footer a:hover{text-decoration:underline}
+.site-footer .brand{color:#fff}
+.site-footer .brand-text span{color:#93aec0}
+.footer-about{max-width:430px;margin:14px 0 0;font-size:14.5px;color:#a8c0cf;line-height:1.8}
+.footer-links{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px;font-size:15px}
+.footer-links b{color:#fff;font-size:13px;letter-spacing:.6px;display:block;margin-bottom:4px}
+.footer-contact{margin:16px 0 0;font-size:15.5px;color:#bfd3e0}
+.footer-contact a{font-weight:700}
+.footer-contact .sep{color:#5d7a8c;margin:0 6px}
+.footer-bottom{margin-top:32px;padding-top:18px;border-top:1px solid rgba(255,255,255,.13);
+  font-size:13px;color:#8aa6b8;display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
+/* ===== تطبيق الخطوط ===== */
+h1,h2{font-family:var(--font-display);font-weight:400;letter-spacing:0}
+@media(max-width:700px){h1,h2{text-wrap:balance}}
+h1{line-height:1.32}
+.eyebrow{font-family:var(--font-accent);font-size:16px;line-height:1.7;letter-spacing:.3px;word-spacing:.28em;text-align:center}
+@media(max-width:380px){.eyebrow{font-size:14.5px;word-spacing:.18em}}
+.qureo h2{font-size:clamp(1.28rem,2.7vw,1.78rem);text-wrap:balance}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://ansary-office.github.io/#website",
+      "url": "https://ansary-office.github.io/",
+      "name": "مكتب الأنصاري للخدمات الإلكترونية",
+      "alternateName": "Ansary Office",
+      "inLanguage": "ar",
+      "publisher": {
+        "@id": "https://ansary-office.github.io/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ansary-office.github.io/#organization",
+      "name": "مكتب الأنصاري للخدمات الإلكترونية",
+      "alternateName": [
+        "Ansary Office",
+        "مكتب الأنصاري"
+      ],
+      "url": "https://ansary-office.github.io/",
+      "description": "مكتب مصري للخدمات الإلكترونية: حل منصة كويرو Qureo و SPX للطلبة، وخدمات الطباعة وتجهيز الملفات، وخدمات الوكالة الإلكترونية.",
+      "areaServed": {
+        "@type": "Country",
+        "name": "مصر",
+        "identifier": "EG"
+      },
+      "knowsLanguage": [
+        "ar",
+        "en"
+      ],
+      "telephone": "+201113487199",
+      "sameAs": [
+        "https://t.me/AnsaryOffice_QUREO_bot",
+        "https://t.me/AnsaryOffice_Services"
+      ],
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "telephone": "+201113487199",
+          "url": "https://t.me/AnsaryOffice_QUREO_bot",
+          "availableLanguage": [
+            "Arabic",
+            "English"
+          ],
+          "areaServed": "EG"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://ansary-office.github.io/#faq",
+      "inLanguage": "ar",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "إيه بوت حل منصة كويرو بتاع مكتب الأنصاري؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "بوت تليجرام بيوصلك بمكتب الأنصاري للخدمات الإلكترونية، ومخصوص لحل منصة كويرو التعليمية. بتفتحه من اللينك، بتبعت اللي محتاجه، وبتكمل معانا على طول من غير ما تنزل أي تطبيق."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "البوت بيخدم أنهي صفوف؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "أولى ثانوي، وتانية ثانوي، والثانوي الفني، ومدارس اللغات."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "أنهي مواد على منصة كويرو بتشتغلوا عليها؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "من ضمن المواد اللي بنشتغل عليها: Python، و JavaScript، والثقافة المالية SPX. ابعت لنا صفك والمادة على البوت، وهنأكدلك إننا بنشتغل عليها."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "إزاي أبدأ؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "افتح بوت كويرو من https://t.me/AnsaryOffice_QUREO_bot وابعت رسالة فيها اسمك، وصفك، والمادة اللي محتاجها. هنرد عليك بخطوات الشغل."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "فيه محاولة مجانية؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "أيوه، فيه محاولة مجانية تجرب بيها البوت قبل ما تكمل. اطلبها من البوت نفسه."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "الدرجة الكاملة 100% مضمونة؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "هدفنا إنك توصل للدرجة الكاملة 100%، وبنمشي معاك خطوة بخطوة لحد ما توصلها. الدرجة في الآخر بتتحسب على شغلك والتزامك معانا، فمفيش حد يقدر يوعدك بدرجة من غير شغل."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "البوت بيشتغل على الموبايل؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "أيوه. البوت شغال جوه تليجرام، فبيشتغل على أي موبايل من غير ما تنزل تطبيق جديد."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "مكتب الأنصاري بيقدم إيه غير حل المنصات؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "خدمات الطباعة وتجهيز الملفات، وخدمات الوكالة الإلكترونية. الطباعة وتجهيز الملفات بتتفق عليها على واتساب أو تليفون على 01113487199، والوكالة الإلكترونية من نفس بوت المكتب على تليجرام."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">تخطى إلى المحتوى</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="https://ansary-office.github.io/" aria-label="مكتب الأنصاري للخدمات الإلكترونية">
+      <span class="brand-mark" aria-hidden="true">أ</span>
+      <span class="brand-text">
+        <b>مكتب الأنصاري للخدمات الإلكترونية</b>
+        <span>Ansary Office</span>
+      </span>
+    </a>
+    <a class="header-cta" href="https://t.me/AnsaryOffice_QUREO_bot" rel="noopener">بوت كويرو</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <p class="eyebrow">مكتب مصري للخدمات الإلكترونية</p>
+      <h1>حل منصة كويرو Qureo و SPX لطلبة أولى وتانية ثانوي والثانوي الفني واللغات</h1>
+      <p class="lead">
+        مكتب الأنصاري للخدمات الإلكترونية بيمشي معاك في منصة كويرو خطوة بخطوة، من أول المادة لحد
+        الدرجة الكاملة 100%. ومعاه خدمات الطباعة وتجهيز الملفات، وخدمات الوكالة الإلكترونية.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://t.me/AnsaryOffice_QUREO_bot" rel="noopener">ابدأ من بوت كويرو</a>
+        <a class="btn btn-ghost" href="https://t.me/AnsaryOffice_Services" rel="noopener">قناة التليجرام</a>
+      </div>
+      <p class="hero-note">البوت شغال جوه تليجرام، مفيش تطبيق تنزله، وفيه محاولة مجانية تجربها الأول.
+        أو كلمنا على <a class="hero-tel" href="tel:+201113487199" dir="ltr">01113487199</a> اتصال وواتساب.</p>
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>خدمات مكتب الأنصاري</h2>
+        <p>ثلاث خدمات، وكل واحدة ليها بوت أو لينك توصل منه على طول.</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4M7 9h6"/></svg></div>
+          <h3>حل المنصات التعليمية: <span style="white-space:nowrap">Qureo &amp; SPX</span></h3>
+          <p>
+            حل مهام منصة كويرو Qureo و SPX لطلبة أولى ثانوي وتانية ثانوي والثانوي الفني ومدارس اللغات،
+            في المواد اللي على المنصة زي Python و JavaScript والثقافة المالية SPX.
+          </p>
+          <a href="https://t.me/AnsaryOffice_QUREO_bot" rel="noopener">افتح بوت كويرو</a>
+        </article>
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V4h10v4"/><rect x="4" y="8" width="16" height="8" rx="2"/><path d="M7 16h10v4H7z"/></svg></div>
+          <h3>خدمات الطباعة وتجهيز الملفات</h3>
+          <p>
+            بنطبع مستنداتك وملفاتك ونجهزها للتسليم. ابعتلنا الملف والتفاصيل على واتساب،
+            وهنرد عليك بالخطوات.
+          </p>
+          <a href="https://wa.me/201113487199" rel="noopener">كلمنا على واتساب</a>
+        </article>
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16v12H4z"/><path d="M9 7V5h6v2M4 12h16"/></svg></div>
+          <h3>خدمات الوكالة الإلكترونية</h3>
+          <p>
+            إجراءات إلكترونية بتاخد وقتك؟ ابعتلنا اللي محتاجه على بوت المكتب، وهنقولك نقدر نخلصه
+            إزاي والخطوات بالتفصيل.
+          </p>
+          <a href="https://t.me/AnsaryOffice_QUREO_bot" rel="noopener">افتح بوت المكتب</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="qureo" style="padding-top:0">
+    <div class="wrap">
+      <div class="qureo">
+        <div class="qureo-grid">
+          <div>
+            <h2>بوت حل منصة كويرو: إيه اللي بيعمله؟</h2>
+            <p>
+              البوت مخصوص لحل <b>منصة كويرو</b> التعليمية. لو انت في <b>أولى ثانوي</b> أو <b>تانية ثانوي</b>،
+              أو في <b>الثانوي الفني</b>، أو في <b>مدارس اللغات</b>، البوت بيوصلك بالشغل اللي محتاجه على المنصة
+              من غير لف ودوران.
+            </p>
+            <p>
+              بنشتغل على المواد اللي على المنصة، ومنها <b>Python</b> و <b>JavaScript</b> و
+              <b>الثقافة المالية SPX</b>. والهدف واضح: <b>الدرجة الكاملة 100%</b>. وعلشان تتأكد إننا
+              مناسبين ليك، فيه <b>محاولة مجانية</b> تجربها الأول.
+            </p>
+            <ul class="chips" aria-label="الكلمات اللي بنشتغل عليها">
+          <li>أولى ثانوي</li>
+          <li>تانية ثانوي</li>
+          <li>ثانوي فني</li>
+          <li>مدارس اللغات</li>
+          <li>Python</li>
+          <li>JavaScript</li>
+          <li>الثقافة المالية SPX</li>
+          <li>الدرجة الكاملة 100%</li>
+          <li>محاولة مجانية</li>
+            </ul>
+          </div>
+          <div>
+            <h3 style="margin:0 0 16px;color:var(--ink);font-size:1.05rem;font-weight:800">إزاي تبدأ في ٣ خطوات</h3>
+            <ol class="steps">
+              <li><b>افتح البوت</b>اضغط على زرار «ابدأ من بوت كويرو» فوق، أو افتح الرابط من أي متصفح.</li>
+              <li><b>ابعت بياناتك</b>اسمك، صفك، والمادة اللي محتاجها على المنصة.</li>
+              <li><b>ابدأ بمحاولة مجانية</b>جرب الأول، ولو عاجبك نكمل مع بعض لحد الدرجة الكاملة.</li>
+            </ol>
+            <div class="trial"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>محاولة مجانية قبل ما تكمل. اطلبها من البوت.</span></div>
+            <a class="btn btn-primary" style="margin-top:18px;width:100%" href="https://t.me/AnsaryOffice_QUREO_bot" rel="noopener">افتح بوت كويرو الآن</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>أسئلة شائعة</h2>
+        <p>الأسئلة اللي بتتكرر على بوت كويرو وعلى خدمات المكتب.</p>
+      </div>
+      <div class="faq">
+      <details open>
+        <summary>إيه بوت حل منصة كويرو بتاع مكتب الأنصاري؟</summary>
+        <p class="answer">بوت تليجرام بيوصلك بمكتب الأنصاري للخدمات الإلكترونية، ومخصوص لحل منصة كويرو التعليمية. بتفتحه من اللينك، بتبعت اللي محتاجه، وبتكمل معانا على طول من غير ما تنزل أي تطبيق.</p>
+      </details>
+      <details>
+        <summary>البوت بيخدم أنهي صفوف؟</summary>
+        <p class="answer">أولى ثانوي، وتانية ثانوي، والثانوي الفني، ومدارس اللغات.</p>
+      </details>
+      <details>
+        <summary>أنهي مواد على منصة كويرو بتشتغلوا عليها؟</summary>
+        <p class="answer">من ضمن المواد اللي بنشتغل عليها: Python، و JavaScript، والثقافة المالية SPX. ابعت لنا صفك والمادة على البوت، وهنأكدلك إننا بنشتغل عليها.</p>
+      </details>
+      <details>
+        <summary>إزاي أبدأ؟</summary>
+        <p class="answer">افتح بوت كويرو من <a href="https://t.me/AnsaryOffice_QUREO_bot" rel="noopener" dir="ltr">https://t.me/AnsaryOffice_QUREO_bot</a> وابعت رسالة فيها اسمك، وصفك، والمادة اللي محتاجها. هنرد عليك بخطوات الشغل.</p>
+      </details>
+      <details>
+        <summary>فيه محاولة مجانية؟</summary>
+        <p class="answer">أيوه، فيه محاولة مجانية تجرب بيها البوت قبل ما تكمل. اطلبها من البوت نفسه.</p>
+      </details>
+      <details>
+        <summary>الدرجة الكاملة 100% مضمونة؟</summary>
+        <p class="answer">هدفنا إنك توصل للدرجة الكاملة 100%، وبنمشي معاك خطوة بخطوة لحد ما توصلها. الدرجة في الآخر بتتحسب على شغلك والتزامك معانا، فمفيش حد يقدر يوعدك بدرجة من غير شغل.</p>
+      </details>
+      <details>
+        <summary>البوت بيشتغل على الموبايل؟</summary>
+        <p class="answer">أيوه. البوت شغال جوه تليجرام، فبيشتغل على أي موبايل من غير ما تنزل تطبيق جديد.</p>
+      </details>
+      <details>
+        <summary>مكتب الأنصاري بيقدم إيه غير حل المنصات؟</summary>
+        <p class="answer">خدمات الطباعة وتجهيز الملفات، وخدمات الوكالة الإلكترونية. الطباعة وتجهيز الملفات بتتفق عليها على واتساب أو تليفون على 01113487199، والوكالة الإلكترونية من نفس بوت المكتب على تليجرام.</p>
+      </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="brand" style="color:#fff">
+          <span class="brand-mark" aria-hidden="true">أ</span>
+          <span class="brand-text">
+            <b>مكتب الأنصاري للخدمات الإلكترونية</b>
+            <span>Ansary Office</span>
+          </span>
+        </div>
+        <p class="footer-about">
+          حل منصة كويرو Qureo و SPX، وخدمات الطباعة وتجهيز الملفات، وخدمات الوكالة الإلكترونية، كلها من مكتب واحد، على تليجرام وواتساب.
+        </p>
+        <p class="footer-contact">
+          <a href="tel:+201113487199" dir="ltr">01113487199</a>
+          <span class="sep">•</span>
+          <a href="https://wa.me/201113487199" rel="noopener">واتساب</a>
+          <span class="sep">•</span>
+          <span>اتصال ورسائل</span>
+        </p>
+        <!-- العنوان: لو حبيت تضيف عنوان المكتب، ضيفه هنا في سطر تحت الرقم. -->
+      </div>
+      <ul class="footer-links">
+        <li><b>الخدمات</b></li>
+        <li><a href="https://t.me/AnsaryOffice_QUREO_bot" rel="noopener">بوت المكتب (كويرو والوكالة)</a></li>
+        <li><a href="https://wa.me/201113487199" rel="noopener">واتساب: 01113487199</a></li>
+        <li><a href="https://t.me/AnsaryOffice_Services" rel="noopener">قناة التليجرام</a></li>
+      </ul>
+    </div>
+    <div class="footer-bottom">
+      <span><span dir="ltr">© 2026</span> مكتب الأنصاري للخدمات الإلكترونية. جميع الحقوق محفوظة.</span>
+      <span dir="ltr">https://ansary-office.github.io/</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
