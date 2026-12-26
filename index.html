@@ -87,10 +87,11 @@ a{color:var(--cyan)}
   -webkit-backdrop-filter:blur(10px);
   border-bottom:1px solid rgba(79,219,242,.16);position:sticky;top:0;z-index:20}
 .header-inner{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 20px}
-.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:#F6F8FC}
-.brand-mark{width:42px;height:42px;flex:0 0 auto;display:block;object-fit:contain;
-  filter:drop-shadow(0 0 10px rgba(79,219,242,.35))}
-.footer-logo{width:150px;height:auto;display:block;margin:0 0 16px}
+.brand{display:flex;align-items:center;gap:13px;text-decoration:none;color:#F6F8FC}
+.brand-mark{height:48px;width:auto;flex:0 0 auto;display:block;object-fit:contain;
+  filter:drop-shadow(0 0 8px rgba(79,219,242,.30))}
+@media(min-width:640px){.brand-mark{height:56px}}
+.footer-logo{width:172px;height:auto;display:block;margin:0 0 16px}
 .brand-text{display:flex;flex-direction:column;line-height:1.3}
 .brand-text b{font-size:16px;font-weight:400;font-family:var(--font-display);line-height:1.4;color:#F6F8FC}
 .brand-text span{font-size:11.5px;color:#8E97A9;letter-spacing:.6px;direction:ltr;text-align:right}
@@ -346,7 +347,7 @@ h1{line-height:1.46}
 <header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href="https://ansary-office.github.io/" aria-label="مكتب الأنصاري للخدمات الرقمية">
-      <img class="brand-mark" src="logo-mark.png" alt="" width="42" height="42">
+      <img class="brand-mark" src="logo-full.png" alt="" width="44" height="56">
       <span class="brand-text">
         <b>مكتب الأنصاري للخدمات الرقمية</b>
         <span>Ansary Office</span>
@@ -505,7 +506,7 @@ h1{line-height:1.46}
   <div class="wrap">
     <div class="footer-grid">
       <div>
-        <img class="footer-logo" src="logo-full.png" alt="مكتب الأنصاري للخدمات الرقمية, Ansary Office" width="150" height="208">
+        <img class="footer-logo" src="logo-full.png" alt="مكتب الأنصاري للخدمات الرقمية, Ansary Office" width="172" height="219">
         <p class="footer-about">
           حل منصة كويرو Qureo و SPX، وخدمات الطباعة وتجهيز الملفات، وخدمات الوكالة الإلكترونية، كلها من مكتب واحد، على تليجرام وواتساب.
         </p>
