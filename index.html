@@ -1,23 +1,9 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<!-- ==========================================================================
-  مكتب الأنصاري للخدمات الرقمية | Ansary Office  -  index.html
-
-  القيم اللي بتتغير في الملف ده كلها هنا:
-
-    1) SITE_URL     = https://ansary-office.github.io/
-    2) CHANNEL_URL  = https://t.me/AnsaryOffice_Services
-    3) QUREO_BOT    = https://t.me/AnsaryOffice_QUREO_bot
-    4) PHONE        = 01113487199   (اتصال + واتساب + تليجرام)
-
-  الأماكن اللي بتتكرر فيها: <link rel="canonical">، وسم og:url،
-  بيانات JSON-LD، أزرار الصفحة، والفوتر.
-  العنوان مش مكتوب في الصفحة. مكانه محدد في الفوتر لو حبيت تضيفه.
-  ========================================================================== -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#10141D">
+<meta name="theme-color" content="#0D1219">
 <title>حل منصة كويرو Qureo و SPX | مكتب الأنصاري للخدمات الرقمية</title>
 <meta name="description" content="حل منصة كويرو Qureo و SPX لأولى وتانية ثانوي والثانوي الفني واللغات، مع الطباعة وتجهيز الملفات والوكالة الإلكترونية. محاولة مجانية.">
 <meta name="keywords" content="حل منصة كويرو, منصة كويرو, Qureo, حل منصة Qureo, SPX, الثقافة المالية SPX, أولى ثانوي, تانية ثانوي, ثانوي فني, مدارس اللغات, Python, JavaScript, الدرجة الكاملة, محاولة مجانية, حل المنصات التعليمية, مكتب الأنصاري, Ansary Office, خدمات الطباعة, تجهيز الملفات, الوكالة الإلكترونية, مصر">
@@ -28,8 +14,6 @@
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="icon" href="favicon-512.png" sizes="512x512" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon-180.png">
-
-<!-- Open Graph -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="مكتب الأنصاري للخدمات الرقمية">
 <meta property="og:locale" content="ar_EG">
@@ -40,184 +24,220 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="مكتب الأنصاري للخدمات الرقمية: حل منصة كويرو Qureo و SPX">
-
-<!-- Twitter / X -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="حل منصة كويرو Qureo و SPX | مكتب الأنصاري للخدمات الرقمية">
 <meta name="twitter:description" content="حل منصة كويرو Qureo و SPX لأولى وتانية ثانوي والثانوي الفني واللغات، مع الطباعة وتجهيز الملفات والوكالة الإلكترونية. محاولة مجانية.">
 <meta name="twitter:image" content="https://ansary-office.github.io/og-image.png">
-
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lateef&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="fonts.css">
 <style>
-/* ===== الخطوط: ملفات مستضافة جنب index.html في نفس الفولدر ===== */
-@font-face{font-family:"Lalezar";src:url("Lalezar-Regular.ttf") format("truetype");
-  font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:"Tajawal";src:url("Tajawal-Regular.ttf") format("truetype");
-  font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:"Tajawal";src:url("Tajawal-Bold.ttf") format("truetype");
-  font-weight:700;font-style:normal;font-display:swap}
-@font-face{font-family:"Tajawal";src:url("Tajawal-ExtraBold.ttf") format("truetype");
-  font-weight:800;font-style:normal;font-display:swap}
-
 *,*::before,*::after{box-sizing:border-box}
 :root{
-  --bg:#10141D;--paper:#171C27;--soft:#10141D;--surface2:#1C2230;
-  --ink:#F6F8FC;--ink2:#1A1A26;
-  --text:#E9EDF5;--muted:#A2ABBF;--line:rgba(255,255,255,.09);
-  --cyan:#4FDBF2;--magenta:#F480DC;--purple:#B77BF6;--lime:#74F59F;--yellow:#FABE68;
-  --accent:#4FDBF2;--accent2:#4FDBF2;
-  --radius:18px;
-  --shadow:0 1px 2px rgba(0,0,0,.55),0 18px 40px -26px rgba(0,0,0,.95);
-  --font-body:"Tajawal","Segoe UI",Tahoma,"Noto Sans Arabic",Arial,sans-serif;
-  --font-display:"Lalezar","Tajawal","Segoe UI",Tahoma,Arial,sans-serif;
+  --bg:#0D1219;--bg-deep:#080C12;--surface:#141B26;--surface2:#1B2433;--border:#2A3648;
+  --text:#FFFFFF;--muted:#C7D2E0;--faint:#8FA0B5;--primary:#2563EB;
+  --cyan:#22D3EE;--green:#4ADE80;--amber:#F5B301;--orange:#F97316;--pink:#EC4899;--violet:#A78BFA;
+  --grad:linear-gradient(90deg,#22D3EE,#2563EB,#A78BFA,#EC4899,#F97316,#F5B301);
+  --font-ui:"Parastoo","Segoe UI",Tahoma,"Noto Sans Arabic",Arial,sans-serif;
+  --font-body:"Lateef","Noto Naskh Arabic",serif;
+  --font-display:"Hail Elastic Light-1","Parastoo",sans-serif;
 }
-html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-body{margin:0;font-family:var(--font-body);
-  background:var(--bg);color:var(--text);line-height:1.85;font-size:17px;
-  -webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font-body);
+  font-size:20px;line-height:1.8;-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block}
 a{color:var(--cyan)}
-:focus-visible{outline:3px solid var(--cyan);outline-offset:3px;border-radius:6px}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-.skip{position:absolute;inset-inline-start:-9999px;top:8px;background:#171C27;color:#F6F8FC;
-  border:1px solid rgba(79,219,242,.55);padding:10px 16px;border-radius:10px;z-index:99;font-weight:700}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:8px}
+.wrap{max-width:1200px;margin-inline:auto;padding-inline:16px}
+@media(min-width:760px){.wrap{padding-inline:24px}}
+.skip{position:absolute;inset-inline-start:-9999px;top:8px;z-index:99;background:var(--surface2);
+  color:#fff;border:1px solid var(--cyan);border-radius:10px;padding:10px 16px;
+  font-family:var(--font-ui);font-size:15px;text-decoration:none}
 .skip:focus{inset-inline-start:8px}
+h1,h2,h3{font-family:var(--font-ui);line-height:1.4;margin:0}
+p{margin:0}
+.latin{font-family:var(--font-ui);white-space:nowrap;unicode-bidi:isolate}
 
 /* header */
-.site-header{background:rgba(16,20,29,.92);backdrop-filter:blur(10px);
-  -webkit-backdrop-filter:blur(10px);
-  border-bottom:1px solid rgba(79,219,242,.16);position:sticky;top:0;z-index:20}
-.header-inner{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 20px}
-.brand{display:flex;align-items:center;gap:13px;text-decoration:none;color:#F6F8FC}
-.brand-mark-wrap{position:relative;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
-.brand-mark-wrap::before{content:"";position:absolute;inset:-15px;border-radius:50%;z-index:0;
-  background:radial-gradient(closest-side,rgba(79,219,242,.24),rgba(183,123,246,.15) 58%,rgba(244,128,220,0) 100%);
-  filter:blur(7px)}
-.brand-mark{position:relative;z-index:1;height:64px;width:auto;flex:0 0 auto;display:block;object-fit:contain;
-  filter:brightness(1.24) saturate(1.14)
-    drop-shadow(0 0 6px rgba(79,219,242,.45)) drop-shadow(0 0 16px rgba(183,123,246,.30))}
-@media(min-width:640px){.brand-mark{height:76px}}
-.footer-logo{width:172px;height:auto;display:block;margin:0 0 16px}
-.brand-text{display:flex;flex-direction:column;line-height:1.3}
-.brand-text b{font-size:16px;font-weight:400;font-family:var(--font-display);line-height:1.4;color:#F6F8FC}
-.brand-text span{font-size:11.5px;color:#8E97A9;letter-spacing:.6px;direction:ltr;text-align:right}
-.header-cta{display:none;font-size:14.5px;font-weight:800;text-decoration:none;color:#10141D;
-  background:linear-gradient(135deg,var(--cyan),var(--purple));padding:10px 18px;border-radius:12px;
-  box-shadow:0 0 18px rgba(183,123,246,.35)}
-@media(min-width:640px){.header-cta{display:inline-block}}
+.site-header{position:sticky;top:0;z-index:50;background:rgba(13,18,25,.94);
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+.header-inner{display:flex;align-items:center;gap:14px;min-height:72px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff;min-height:48px}
+.brand img{width:52px;height:52px;object-fit:contain;border-radius:50%}
+.brand-text{display:flex;flex-direction:column;line-height:1.35}
+.brand-text b{font-family:var(--font-ui);font-size:17px}
+.brand-text span{font-family:var(--font-ui);font-size:12px;color:var(--faint);letter-spacing:.8px;direction:ltr;text-align:right}
+.main-nav{display:none;margin-inline-start:auto}
+.main-nav ul{display:flex;gap:6px;list-style:none;margin:0;padding:0}
+.main-nav a{display:inline-flex;align-items:center;min-height:48px;padding:8px 14px;border-radius:999px;
+  color:var(--muted);text-decoration:none;font-family:var(--font-ui);font-size:15px}
+.main-nav a:hover{color:#fff;background:var(--surface2)}
+.header-cta{margin-inline-start:auto}
+@media(min-width:900px){.main-nav{display:block}.header-cta{margin-inline-start:12px}}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px;
+  padding:12px 26px;border-radius:999px;font-family:var(--font-ui);font-size:16px;
+  text-decoration:none;border:1px solid transparent;transition:transform .18s ease,background .18s ease,border-color .18s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(0)}
+.btn-primary{background:var(--primary);color:#fff}
+.btn-primary:hover{background:#1D4ED8}
+.btn-amber{background:var(--amber);color:var(--bg)}
+.btn-amber:hover{background:#FFC21F}
+.btn-ghost{background:transparent;color:#fff;border-color:var(--border)}
+.btn-ghost:hover{border-color:var(--cyan);background:rgba(34,211,238,.07)}
+.btn-small{min-height:48px;padding:10px 20px;font-size:15px}
 
 /* hero */
-.hero{position:relative;overflow:hidden;color:#fff;padding:clamp(40px,6.5vw,80px) 0 clamp(44px,6.5vw,84px);
-  background:
-    radial-gradient(120% 130% at 88% 0%,rgba(79,219,242,.22) 0%,rgba(16,20,29,0) 55%),
-    radial-gradient(95% 115% at 6% 100%,rgba(183,123,246,.26) 0%,rgba(16,20,29,0) 62%),
-    #10141D}
-.hero::after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;
-  background:radial-gradient(circle,rgba(244,128,220,.20),transparent 68%);top:-190px;left:-160px;pointer-events:none}
-.hero-inner{position:relative;z-index:1;max-width:780px}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;margin:0 0 18px;padding:6px 15px;border-radius:999px;
-  background:rgba(79,219,242,.09);border:1px solid rgba(79,219,242,.35);color:#A8EEFB;font-size:13.5px}
-h1{margin:0 0 16px;font-size:clamp(1.62rem,4.3vw,2.8rem);line-height:1.46;font-weight:400;letter-spacing:0;
-  color:#F8FAFF;text-shadow:0 0 30px rgba(79,219,242,.22)}
-.lead{margin:0 0 26px;font-size:clamp(1rem,2.2vw,1.13rem);color:#C3CBDC;max-width:62ch}
-.cta-row{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px;
-  padding:13px 24px;border-radius:14px;font-family:var(--font-display);font-weight:400;font-size:17px;text-decoration:none;
-  transition:transform .15s ease,box-shadow .15s ease,background .15s ease,border-color .15s ease}
-.btn:hover{transform:translateY(-2px)}
-.btn-primary{background:linear-gradient(135deg,var(--cyan),var(--purple));color:#10141D;
-  box-shadow:0 10px 30px -14px rgba(79,219,242,.9),0 0 22px -6px rgba(183,123,246,.55)}
-.btn-primary:hover{box-shadow:0 14px 34px -12px rgba(79,219,242,1),0 0 30px -4px rgba(183,123,246,.7)}
-.btn-ghost{background:rgba(255,255,255,.04);color:#F2F5FB;border:1px solid rgba(79,219,242,.45)}
-.btn-ghost:hover{background:rgba(79,219,242,.10);border-color:var(--cyan)}
-.hero-note{margin:18px 0 0;font-size:13.5px;color:#96A0B4}
-.hero-tel{color:var(--lime);font-weight:700;text-decoration:none}
-.hero-tel:hover{text-decoration:underline}
+.hero{position:relative;overflow:hidden;background:
+  radial-gradient(60% 90% at 85% 0%,rgba(37,99,235,.20),transparent 60%),
+  radial-gradient(50% 80% at 8% 100%,rgba(167,139,250,.12),transparent 62%),
+  var(--bg-deep)}
+.hero-inner{display:grid;gap:36px;align-items:center;padding-block:52px 60px}
+@media(min-width:900px){.hero-inner{grid-template-columns:1.08fr .92fr;padding-block:76px 84px}}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:6px 16px;border:1px solid rgba(34,211,238,.4);
+  border-radius:999px;color:var(--cyan);font-family:var(--font-ui);font-size:14px;margin-bottom:20px}
+.hero h1{font-family:var(--font-display);font-weight:400;font-size:clamp(42px,8.5vw,64px);line-height:1.35}
+.hero h1 .grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-sub{font-family:var(--font-ui);font-size:clamp(19px,3.4vw,24px);line-height:1.65;margin-top:16px}
+.hero-lead{color:var(--muted);max-width:58ch;margin-top:12px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero-note{color:var(--faint);font-size:17px;margin-top:18px}
+.hero-note a{color:var(--green);font-family:var(--font-ui);font-size:16px;text-decoration:none}
+.hero-note a:hover{text-decoration:underline}
+.hero-logo{justify-self:center;width:min(400px,78vw);margin:0}
+.hero-logo img{width:100%;height:auto;border-radius:28px;border:1px solid var(--border);
+  box-shadow:0 24px 70px -30px rgba(37,99,235,.65)}
+.hero-logo figcaption{text-align:center;color:var(--faint);font-family:var(--font-ui);
+  font-size:13px;letter-spacing:1px;margin-top:14px;direction:ltr}
+
+/* trust strip */
+.trust{border-block:1px solid var(--border);background:var(--surface)}
+.trust ul{display:flex;flex-wrap:wrap;gap:10px 34px;justify-content:center;list-style:none;
+  margin:0;padding-block:18px;font-family:var(--font-ui);font-size:15px;color:var(--muted)}
+.trust li{display:flex;align-items:center;gap:9px}
+.trust svg{width:20px;height:20px;flex:0 0 auto;fill:none;stroke:var(--cyan);stroke-width:2;
+  stroke-linecap:round;stroke-linejoin:round}
 
 /* sections */
-.section{padding:clamp(38px,5.5vw,70px) 0}
-.section-head{max-width:730px;margin:0 auto clamp(24px,4vw,40px);text-align:center}
-h2{margin:0 0 10px;font-size:clamp(1.35rem,3.1vw,2rem);line-height:1.5;font-weight:400;color:#F8FAFF;
-  text-shadow:0 0 24px rgba(79,219,242,.18)}
-.section-head p{margin:0;color:var(--muted)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:18px}
-.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
-  padding:26px 24px;box-shadow:var(--shadow);transition:border-color .18s ease,box-shadow .18s ease}
-.card:hover{border-color:rgba(79,219,242,.38);box-shadow:var(--shadow),0 0 26px -8px rgba(79,219,242,.45)}
-.card h3{margin:0 0 8px;font-size:1.24rem;color:#F8FAFF;font-family:var(--font-display);font-weight:400;line-height:1.5}
-.card p{margin:0;color:var(--muted);font-size:15.5px}
-.card a{font-size:14.5px;font-weight:800;text-decoration:none;display:inline-block;margin-top:12px;color:var(--cyan)}
-.card a:hover{text-decoration:underline}
-.icon{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
-  background:rgba(79,219,242,.12);color:var(--cyan);margin-bottom:14px}
-.card:nth-of-type(2) .icon{background:rgba(244,128,220,.12);color:var(--magenta)}
-.card:nth-of-type(3) .icon{background:rgba(116,245,159,.12);color:var(--lime)}
-.icon svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.9;
+.section{padding-block:56px}
+@media(min-width:900px){.section{padding-block:80px}}
+.section-head{max-width:760px;margin:0 auto 40px;text-align:center}
+.section-kicker{font-family:var(--font-ui);font-size:14px;color:var(--cyan);margin-bottom:8px}
+.section-head h2{font-size:clamp(27px,4.6vw,36px)}
+.section-head p{color:var(--muted);margin-top:10px}
+
+/* services */
+.grid{display:grid;gap:18px;grid-template-columns:1fr}
+@media(min-width:640px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1020px){.grid{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:24px;padding:26px 24px;
+  display:flex;flex-direction:column;transition:border-color .18s ease,transform .18s ease}
+.card:hover{transform:translateY(-3px);border-color:var(--accent,var(--cyan))}
+.card .icon{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;margin-bottom:16px;
+  color:var(--accent,var(--cyan));background:color-mix(in srgb,var(--accent,var(--cyan)) 12%,transparent)}
+.card .icon svg{width:27px;height:27px;fill:none;stroke:currentColor;stroke-width:1.8;
   stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:21px;margin-bottom:8px}
+.card p{color:var(--muted);flex:1}
+.card .who{font-family:var(--font-ui);font-size:13px;color:var(--accent,var(--cyan));margin-bottom:8px}
+.card-link{display:inline-flex;align-items:center;min-height:48px;margin-top:14px;
+  font-family:var(--font-ui);font-size:15px;color:var(--accent,var(--cyan));text-decoration:none}
+.card-link:hover{text-decoration:underline}
+.a-cyan{--accent:var(--cyan)}.a-orange{--accent:var(--orange)}.a-green{--accent:var(--green)}
+.a-violet{--accent:var(--violet)}.a-pink{--accent:var(--pink)}.a-amber{--accent:var(--amber)}
 
 /* qureo */
-.qureo{background:linear-gradient(180deg,#1A1F2B,#131822);border:1px solid var(--line);border-radius:24px;
-  padding:clamp(22px,4vw,44px);box-shadow:var(--shadow)}
-.qureo-grid{display:grid;gap:28px}
-@media(min-width:830px){.qureo-grid{grid-template-columns:1.1fr .9fr;gap:42px;align-items:start}}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px;padding:0;list-style:none}
-.chips li{background:rgba(183,123,246,.11);border:1px solid rgba(183,123,246,.30);color:#DED5FB;font-size:13.5px;
-  padding:5px 13px;border-radius:999px;font-weight:500}
-.qureo p{color:var(--muted);margin:0 0 14px;font-size:15.8px}
-.qureo p b{color:#FFFFFF;font-weight:800}
-.steps{list-style:none;margin:0;padding:0}
-.steps li{position:relative;padding-inline-start:46px;margin-bottom:18px;color:var(--muted);font-size:15.4px}
-.steps li::before{position:absolute;inset-inline-start:0;top:3px;width:30px;height:30px;border-radius:50%;
-  background:linear-gradient(135deg,var(--cyan),var(--purple));color:#10141D;
-  box-shadow:0 0 16px rgba(79,219,242,.4);
-  display:grid;place-items:center;font-size:14px;font-weight:800}
-.steps li:nth-child(1)::before{content:"1"}
-.steps li:nth-child(2)::before{content:"2"}
-.steps li:nth-child(3)::before{content:"3"}
-.steps li b{display:block;color:#F2F5FB;font-weight:800;margin-bottom:1px}
-.trial{margin-top:20px;display:flex;align-items:center;gap:10px;background:rgba(116,245,159,.09);
-  border:1px solid rgba(116,245,159,.30);border-radius:14px;padding:14px 16px;color:#C9FADB;font-size:14.8px;font-weight:600}
-.trial svg{width:22px;height:22px;flex:0 0 auto;fill:none;stroke:currentColor;stroke-width:2;
-  stroke-linecap:round;stroke-linejoin:round}
+.qureo{background:linear-gradient(180deg,var(--surface2),var(--surface));
+  border:1px solid var(--border);border-radius:28px;padding:clamp(24px,4.5vw,48px)}
+.qureo-grid{display:grid;gap:34px}
+@media(min-width:900px){.qureo-grid{grid-template-columns:1.08fr .92fr;gap:48px;align-items:start}}
+.qureo h2{font-size:clamp(25px,4.2vw,33px);margin-bottom:14px}
+.qureo p{color:var(--muted);margin-bottom:14px}
+.qureo p b{color:#fff;font-family:var(--font-ui);font-size:.92em}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:20px 0 0;padding:0}
+.chips li{border:1px solid rgba(34,211,238,.35);background:rgba(34,211,238,.08);color:#D9F6FD;
+  border-radius:999px;padding:5px 14px;font-family:var(--font-ui);font-size:14px;line-height:1.7}
+.steps{list-style:none;margin:0;padding:0;counter-reset:step}
+.steps li{position:relative;padding-inline-start:54px;margin-bottom:20px;color:var(--muted)}
+.steps li::before{counter-increment:step;content:counter(step);position:absolute;inset-inline-start:0;top:2px;
+  width:38px;height:38px;border-radius:50%;display:grid;place-items:center;
+  background:var(--primary);color:#fff;font-family:var(--font-ui);font-size:16px}
+.steps li b{display:block;color:#fff;font-family:var(--font-ui);font-size:17px;margin-bottom:2px}
+.trial{display:flex;gap:11px;align-items:flex-start;margin-top:22px;padding:15px 17px;border-radius:16px;
+  background:rgba(74,222,128,.09);border:1px solid rgba(74,222,128,.35);color:#D8FBE3}
+.trial svg{width:23px;height:23px;flex:0 0 auto;margin-top:5px;fill:none;stroke:var(--green);
+  stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.qureo .btn{width:100%;margin-top:20px}
+
+/* why */
+.why-grid{display:grid;gap:18px;grid-template-columns:1fr}
+@media(min-width:760px){.why-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1020px){.why-grid{grid-template-columns:repeat(4,1fr)}}
+.why{background:transparent;border-inline-start:3px solid var(--accent,var(--cyan));padding:6px 18px}
+.why h3{font-size:19px;margin-bottom:6px}
+.why p{color:var(--muted);font-size:18px}
 
 /* faq */
-.faq{max-width:820px;margin:0 auto}
-details{background:var(--paper);border:1px solid var(--line);border-radius:14px;
-  margin-bottom:10px;box-shadow:var(--shadow)}
-details[open]{border-color:rgba(79,219,242,.30)}
+.faq{max-width:840px;margin-inline:auto}
+details{background:var(--surface);border:1px solid var(--border);border-radius:16px;margin-bottom:12px}
+details[open]{border-color:rgba(34,211,238,.45)}
 summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:14px;
-  padding:17px 20px;font-weight:700;color:#F2F5FB;font-size:16px}
+  min-height:56px;padding:15px 20px;font-family:var(--font-ui);font-size:16.5px;line-height:1.65}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";font-size:23px;line-height:1;color:var(--cyan);font-weight:700;flex:0 0 auto}
+summary::after{content:"+";color:var(--cyan);font-size:24px;line-height:1;flex:0 0 auto}
 details[open] summary::after{content:"−"}
-details[open] summary{color:var(--cyan)}
-details .answer{margin:0;padding:0 20px 20px;color:var(--muted);font-size:15.5px}
+details .answer{padding:0 20px 20px;color:var(--muted)}
+details .answer a{word-break:break-all}
+
+/* final cta */
+.final-cta{position:relative;overflow:hidden;text-align:center;background:var(--bg-deep);
+  border:1px solid var(--border);border-radius:28px;padding:clamp(34px,6vw,60px) 22px}
+.final-cta::before{content:"";position:absolute;inset-block-start:0;inset-inline:0;height:4px;background:var(--grad)}
+.final-cta h2{font-size:clamp(26px,4.6vw,36px)}
+.final-cta p{color:var(--muted);max-width:56ch;margin:12px auto 0}
+.final-cta .cta-row{justify-content:center}
 
 /* footer */
-.site-footer{background:#0C1017;color:#A9B3C6;padding:44px 0 26px;margin-top:10px;
-  border-top:1px solid rgba(79,219,242,.14)}
-.footer-grid{display:flex;flex-wrap:wrap;gap:26px;justify-content:space-between;align-items:flex-start}
-.site-footer a{color:#BDF1FA;text-decoration:none}
-.site-footer a:hover{text-decoration:underline}
-.site-footer .brand{color:#F6F8FC}
-.site-footer .brand-text span{color:#8E97A9}
-.footer-about{max-width:430px;margin:14px 0 0;font-size:14.5px;color:#98A2B6;line-height:1.8}
-.footer-links{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px;font-size:15px}
-.footer-links b{color:#F6F8FC;font-size:13px;letter-spacing:.6px;display:block;margin-bottom:4px}
-.footer-contact{margin:16px 0 0;font-size:15.5px;color:#A9B3C6}
-.footer-contact a{font-weight:700}
-.footer-contact .sep{color:#4A5162;margin:0 6px}
-.footer-bottom{margin-top:32px;padding-top:18px;border-top:1px solid rgba(255,255,255,.08);
-  font-size:13px;color:#7C8698;display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
-/* ===== تطبيق الخطوط ===== */
-h1,h2{font-family:var(--font-display);font-weight:400;letter-spacing:0}
-@media(max-width:700px){h1,h2{text-wrap:balance}}
-h1{line-height:1.46}
-.eyebrow{font-family:var(--font-body);font-size:15px;line-height:1.7;letter-spacing:0;text-align:center}
-@media(max-width:380px){.eyebrow{font-size:14px}}
-.qureo h2{font-size:clamp(1.28rem,2.7vw,1.78rem);text-wrap:balance}
-@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-</style>
+.site-footer{background:var(--bg-deep);border-top:1px solid var(--border);padding-block:52px 30px}
+.footer-grid{display:grid;gap:36px}
+@media(min-width:860px){.footer-grid{grid-template-columns:1.3fr .7fr .7fr}}
+.footer-logo{width:150px;height:auto;border-radius:20px;border:1px solid var(--border);margin-bottom:16px}
+.footer-about{color:var(--muted);max-width:46ch}
+.footer-contact{margin-top:16px;font-family:var(--font-ui);font-size:15px;color:var(--muted)}
+.footer-contact a{color:#fff;text-decoration:none}
+.footer-contact a:hover{text-decoration:underline}
+.footer-contact .sep{color:var(--faint);margin-inline:7px}
+.footer-links{list-style:none;margin:0;padding:0}
+.footer-links li{margin-bottom:4px}
+.footer-links .head{font-family:var(--font-ui);font-size:14px;color:var(--faint);margin-bottom:10px}
+.footer-links a{display:inline-flex;align-items:center;min-height:48px;color:var(--muted);
+  text-decoration:none;font-family:var(--font-ui);font-size:15px}
+.footer-links a:hover{color:#fff;text-decoration:underline}
+.footer-bottom{margin-top:38px;padding-top:20px;border-top:1px solid var(--border);
+  display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;
+  color:var(--faint);font-family:var(--font-ui);font-size:13px}
 
+/* mobile action bar */
+.mobile-bar{display:none}
+@media(max-width:899px){
+  body{padding-bottom:76px}
+  .mobile-bar{display:grid;grid-template-columns:1fr 1fr 1fr;position:fixed;inset-inline:0;bottom:0;z-index:60;
+    background:rgba(8,12,18,.97);border-top:1px solid var(--border);
+    padding:8px 10px calc(8px + env(safe-area-inset-bottom))}
+  .mobile-bar a{display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:14px;
+    font-family:var(--font-ui);font-size:15px;text-decoration:none;color:#fff}
+  .mobile-bar .mb-bot{background:var(--primary)}
+  .mobile-bar .mb-wa{background:var(--amber);color:var(--bg);margin-inline:8px}
+  .mobile-bar .mb-call{border:1px solid var(--border)}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important;animation:none!important}
+}
+</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -352,13 +372,18 @@ h1{line-height:1.46}
 <header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href="https://ansary-office.github.io/" aria-label="مكتب الأنصاري للخدمات الرقمية">
-      <span class="brand-mark-wrap"><img class="brand-mark" src="logo-full.png" alt="" width="60" height="76"></span>
-      <span class="brand-text">
-        <b>مكتب الأنصاري للخدمات الرقمية</b>
-        <span>Ansary Office</span>
-      </span>
+      <img src="logo-full.png" alt="" width="52" height="52">
+      <span class="brand-text"><b>مكتب الأنصاري</b><span>ANSARY OFFICE</span></span>
     </a>
-    <a class="header-cta" href="https://t.me/AnsaryOffice_QUREO_bot" rel="noopener">بوت كويرو</a>
+    <nav class="main-nav" aria-label="التنقل الرئيسي">
+      <ul>
+        <li><a href="#services">الخدمات</a></li>
+        <li><a href="#qureo">منصة كويرو</a></li>
+        <li><a href="#why">ليه إحنا؟</a></li>
+        <li><a href="#faq">أسئلة شائعة</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-primary btn-small header-cta" href="https://t.me/AnsaryOffice_QUREO_bot" rel="noopener">افتح بوت المكتب</a>
   </div>
 </header>
 
@@ -366,54 +391,84 @@ h1{line-height:1.46}
 
   <section class="hero">
     <div class="wrap hero-inner">
-      <p class="eyebrow">مكتب مصري للخدمات الرقمية</p>
-      <h1>حل منصة كويرو Qureo و SPX لطلبة أولى وتانية ثانوي والثانوي الفني واللغات</h1>
-      <p class="lead">
-        مكتب الأنصاري للخدمات الرقمية بيمشي معاك في منصة كويرو خطوة بخطوة، من أول المادة لحد
-        الدرجة الكاملة 100%. ومعاه خدمات الطباعة وتجهيز الملفات، وخدمات الوكالة الإلكترونية.
-      </p>
-      <div class="cta-row">
-        <a class="btn btn-primary" href="https://t.me/AnsaryOffice_QUREO_bot" rel="noopener">ابدأ من بوت كويرو</a>
-        <a class="btn btn-ghost" href="https://t.me/AnsaryOffice_Services" rel="noopener">قناة التليجرام</a>
+      <div>
+        <p class="eyebrow">مكتب مصري للخدمات الرقمية</p>
+        <h1>كل خدماتك <span class="grad">في مكان واحد</span></h1>
+        <p class="hero-sub">حل منصة كويرو <span class="latin">Qureo</span> و <span class="latin">SPX</span> لطلبة أولى وتانية ثانوي والثانوي الفني واللغات</p>
+        <p class="hero-lead">مكتب الأنصاري بيمشي معاك خطوة بخطوة، من أول ما تبعت طلبك لحد ما يخلص، في المنصات التعليمية والطباعة وتجهيز الملفات والخدمات الإلكترونية والتصميم والميديا. الهدف واضح، والخطوات واضحة من قبل ما نبدأ.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://t.me/AnsaryOffice_QUREO_bot" rel="noopener">ابدأ من بوت كويرو</a>
+          <a class="btn btn-ghost" href="#services">شوف كل الخدمات</a>
+        </div>
+        <p class="hero-note">البوت شغال جوه تليجرام، مفيش تطبيق تنزله، وفيه محاولة مجانية تجربها الأول. أو كلمنا على <a href="tel:+201113487199" dir="ltr">01113487199</a> اتصال وواتساب.</p>
       </div>
-      <p class="hero-note">البوت شغال جوه تليجرام، مفيش تطبيق تنزله، وفيه محاولة مجانية تجربها الأول.
-        أو كلمنا على <a class="hero-tel" href="tel:+201113487199" dir="ltr">01113487199</a> اتصال وواتساب.</p>
+      <figure class="hero-logo">
+        <img src="logo-full.png" alt="لوجو مكتب الأنصاري: خدمات رقمية وطباعة وتصميم وميديا وذكاء اصطناعي" width="420" height="535" fetchpriority="high">
+        <figcaption>Digital • Print • Design • Media • AI</figcaption>
+      </figure>
     </div>
   </section>
+
+  <div class="trust">
+    <div class="wrap">
+      <ul>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>محاولة مجانية قبل ما تكمل</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg>شغل من موبايلك على تليجرام وواتساب</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>خطوات واضحة من قبل ما نبدأ</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3.5 8-7 10-3.5-2-7-5-7-10V6z"/></svg>هدفنا الدرجة الكاملة، من غير وعود فاضية</li>
+      </ul>
+    </div>
+  </div>
 
   <section class="section" id="services">
     <div class="wrap">
       <div class="section-head">
+        <p class="section-kicker">خدمات رقمية • طباعة • تصميم • ذكاء اصطناعي</p>
         <h2>خدمات مكتب الأنصاري</h2>
-        <p>ثلاث خدمات، وكل واحدة ليها بوت أو لينك توصل منه على طول.</p>
+        <p>ست خدمات رئيسية، وكل واحدة ليها طريق وصول مباشر. ابعت طلبك، وهنقولك الخطوات بالتفصيل قبل ما نبدأ.</p>
       </div>
       <div class="grid">
-        <article class="card">
-          <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4M7 9h6"/></svg></div>
-          <h3>حل المنصات التعليمية: <span style="white-space:nowrap">Qureo &amp; SPX</span></h3>
-          <p>
-            حل مهام منصة كويرو Qureo و SPX لطلبة أولى ثانوي وتانية ثانوي والثانوي الفني ومدارس اللغات،
-            في المواد اللي على المنصة زي Python و JavaScript والثقافة المالية SPX.
-          </p>
-          <a href="https://t.me/AnsaryOffice_QUREO_bot" rel="noopener">افتح بوت كويرو</a>
+        <article class="card a-cyan">
+          <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4M7 9h6M7 13h4"/></svg></div>
+          <p class="who">للطلبة</p>
+          <h3>حل <span class="latin">Qureo</span> و <span class="latin">SPX</span></h3>
+          <p>مساعدة ومتابعة خطوة بخطوة في مهام منصة كويرو لأولى وتانية ثانوي والثانوي الفني ومدارس اللغات، في مواد زي <span class="latin">Python</span> و <span class="latin">JavaScript</span> والثقافة المالية <span class="latin">SPX</span>، وهدفنا معاك الدرجة الكاملة.</p>
+          <a class="card-link" href="https://t.me/AnsaryOffice_QUREO_bot" rel="noopener">افتح بوت كويرو ←</a>
         </article>
-        <article class="card">
-          <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V4h10v4"/><rect x="4" y="8" width="16" height="8" rx="2"/><path d="M7 16h10v4H7z"/></svg></div>
-          <h3>خدمات الطباعة وتجهيز الملفات</h3>
-          <p>
-            بنطبع مستنداتك وملفاتك ونجهزها للتسليم. ابعتلنا الملف والتفاصيل على واتساب،
-            وهنرد عليك بالخطوات.
-          </p>
-          <a href="https://wa.me/201113487199" rel="noopener">كلمنا على واتساب</a>
+        <article class="card a-orange">
+          <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V4h10v4"/><rect x="4" y="8" width="16" height="8" rx="2"/><path d="M7 13h10v7H7zM17 11h.01"/></svg></div>
+          <p class="who">للطلبة والمدرسين</p>
+          <h3>طباعة وتجهيز ملفات</h3>
+          <p>طباعة وتصوير على أنواع ورق مختلفة، وتجليد وتغليف، وتجهيز مذكرات وملفات وتنسيق <span class="latin">Word</span> و <span class="latin">PDF</span> و <span class="latin">Excel</span>. ابعت الملف والتفاصيل على واتساب، وهنرد عليك بالخطوات.</p>
+          <a class="card-link" href="https://wa.me/201113487199" rel="noopener">ابعت ملفك على واتساب ←</a>
         </article>
-        <article class="card">
-          <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16v12H4z"/><path d="M9 7V5h6v2M4 12h16"/></svg></div>
-          <h3>خدمات الوكالة الإلكترونية</h3>
-          <p>
-            إجراءات إلكترونية بتاخد وقتك؟ ابعتلنا اللي محتاجه على بوت المكتب، وهنقولك نقدر نخلصه
-            إزاي والخطوات بالتفصيل.
-          </p>
-          <a href="https://t.me/AnsaryOffice_QUREO_bot" rel="noopener">افتح بوت المكتب</a>
+        <article class="card a-green">
+          <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div>
+          <p class="who">للأفراد والطلبة</p>
+          <h3>وكالة إلكترونية وخدمات حكومية</h3>
+          <p>استمارات إلكترونية وخدمات حكومية ورقمية بتاخد وقتك. ابعتلنا اللي محتاجه على بوت المكتب، وهنقولك نقدر نخلصه إزاي والخطوات بالتفصيل قبل ما نبدأ.</p>
+          <a class="card-link" href="https://t.me/AnsaryOffice_QUREO_bot" rel="noopener">افتح بوت المكتب ←</a>
+        </article>
+        <article class="card a-violet">
+          <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="8" r="3.5"/><circle cx="16" cy="8" r="3.5"/><circle cx="12" cy="16" r="3.5"/></svg></div>
+          <p class="who">لأصحاب الصفحات وصناع المحتوى</p>
+          <h3>تصميم وميديا ومونتاج</h3>
+          <p>بوسترات وهوية بصرية ومونتاج فيديو وعناوين مصغرة وكابشن، بهوية ثابتة وشكل احترافي يناسب صفحتك أو قناتك من أول مرة.</p>
+          <a class="card-link" href="https://wa.me/201113487199" rel="noopener">اطلب تصميمك على واتساب ←</a>
+        </article>
+        <article class="card a-pink">
+          <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5v5l4.5-2.5z"/></svg></div>
+          <p class="who">للمحلات والصفحات</p>
+          <h3>تسويق وريلز وإعلانات</h3>
+          <p>ريلز جذابة وإعلانات ممولة وإدارة صفحات وباقات شهرية للمحلات والصفحات، بمحتوى منظم يوصل لعميلك من غير لف ودوران.</p>
+          <a class="card-link" href="https://t.me/AnsaryOffice_Services" rel="noopener">تابع قناة التليجرام ←</a>
+        </article>
+        <article class="card a-amber">
+          <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h4"/></svg></div>
+          <p class="who">للأفراد والطلبة</p>
+          <h3>دفع فواتير واشتراكات دولية</h3>
+          <p>دفع فواتير وشحن وخدمات محلية، واشتراكات دولية وخدمات دفع بالدولار. ابعتلنا اللي محتاجه، وهنأكدلك الخطوات قبل التنفيذ.</p>
+          <a class="card-link" href="https://wa.me/201113487199" rel="noopener">اسأل على واتساب ←</a>
         </article>
       </div>
     </div>
@@ -425,38 +480,61 @@ h1{line-height:1.46}
         <div class="qureo-grid">
           <div>
             <h2>بوت حل منصة كويرو: إيه اللي بيعمله؟</h2>
-            <p>
-              البوت مخصوص لحل <b>منصة كويرو</b> التعليمية. لو انت في <b>أولى ثانوي</b> أو <b>تانية ثانوي</b>،
-              أو في <b>الثانوي الفني</b>، أو في <b>مدارس اللغات</b>، البوت بيوصلك بالشغل اللي محتاجه على المنصة
-              من غير لف ودوران.
-            </p>
-            <p>
-              بنشتغل على المواد اللي على المنصة، ومنها <b>Python</b> و <b>JavaScript</b> و
-              <b>الثقافة المالية SPX</b>. والهدف واضح: <b>الدرجة الكاملة 100%</b>. وعلشان تتأكد إننا
-              مناسبين ليك، فيه <b>محاولة مجانية</b> تجربها الأول.
-            </p>
-            <ul class="chips" aria-label="الكلمات اللي بنشتغل عليها">
-          <li>أولى ثانوي</li>
-          <li>تانية ثانوي</li>
-          <li>ثانوي فني</li>
-          <li>مدارس اللغات</li>
-          <li>Python</li>
-          <li>JavaScript</li>
-          <li>الثقافة المالية SPX</li>
-          <li>الدرجة الكاملة 100%</li>
-          <li>محاولة مجانية</li>
+            <p>البوت مخصوص لمساعدتك ومتابعتك في <b>منصة كويرو</b> التعليمية خطوة بخطوة. لو انت في <b>أولى ثانوي</b> أو <b>تانية ثانوي</b>، أو في <b>الثانوي الفني</b>، أو في <b>مدارس اللغات</b>، البوت بيوصلك بالشغل اللي محتاجه على المنصة من غير لف ودوران.</p>
+            <p>بنشتغل على المواد اللي على المنصة، ومنها <b>Python</b> و <b>JavaScript</b> و <b>الثقافة المالية SPX</b>. والهدف واضح: <b>الدرجة الكاملة 100%</b>، وهو هدف بنمشي له معاك بشغلك والتزامك، مش وعد جاهز. وعلشان تتأكد إننا مناسبين ليك، فيه <b>محاولة مجانية</b> تجربها الأول.</p>
+            <ul class="chips" aria-label="الصفوف والمواد اللي بنشتغل عليها">
+              <li>أولى ثانوي</li>
+              <li>تانية ثانوي</li>
+              <li>ثانوي فني</li>
+              <li>مدارس اللغات</li>
+              <li><span class="latin">Python</span></li>
+              <li><span class="latin">JavaScript</span></li>
+              <li>الثقافة المالية <span class="latin">SPX</span></li>
+              <li>الدرجة الكاملة 100%</li>
+              <li>محاولة مجانية</li>
             </ul>
           </div>
           <div>
-            <h3 style="margin:0 0 16px;color:var(--ink);font-size:1.18rem;font-family:var(--font-display);font-weight:400;line-height:1.5">إزاي تبدأ في ٣ خطوات</h3>
+            <h3 style="font-size:20px;margin-bottom:18px">إزاي تبدأ في ٣ خطوات</h3>
             <ol class="steps">
               <li><b>افتح البوت</b>اضغط على زرار «ابدأ من بوت كويرو» فوق، أو افتح الرابط من أي متصفح.</li>
               <li><b>ابعت بياناتك</b>اسمك، صفك، والمادة اللي محتاجها على المنصة.</li>
               <li><b>ابدأ بمحاولة مجانية</b>جرب الأول، ولو عاجبك نكمل مع بعض لحد الدرجة الكاملة.</li>
             </ol>
-            <div class="trial"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>محاولة مجانية قبل ما تكمل. اطلبها من البوت.</span></div>
-            <a class="btn btn-primary" style="margin-top:18px;width:100%" href="https://t.me/AnsaryOffice_QUREO_bot" rel="noopener">افتح بوت كويرو الآن</a>
+            <div class="trial">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              <span>محاولة مجانية قبل ما تكمل. اطلبها من البوت.</span>
+            </div>
+            <a class="btn btn-primary" href="https://t.me/AnsaryOffice_QUREO_bot" rel="noopener">افتح بوت كويرو الآن</a>
           </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="why" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-kicker">مكتب واحد، خطوات واضحة</p>
+        <h2>ليه مكتب الأنصاري؟</h2>
+        <p>لأن طلبك بيخلص من مكان واحد، وبخطوات معروفة من أول رسالة.</p>
+      </div>
+      <div class="why-grid">
+        <div class="why a-cyan">
+          <h3>كل خدماتك في مكان واحد</h3>
+          <p>منصات تعليمية وطباعة وخدمات إلكترونية وتصميم ودفع، من غير ما تلف على كذا مكان.</p>
+        </div>
+        <div class="why a-green">
+          <h3>جرب قبل ما تكمل</h3>
+          <p>في خدمة كويرو فيه محاولة مجانية الأول، عشان تتأكد بنفسك قبل أي التزام.</p>
+        </div>
+        <div class="why a-amber">
+          <h3>خطوات واضحة</h3>
+          <p>هنقولك تبعت إيه، وهنعمل إيه، والخطوة اللي بعدها إيه، قبل ما نبدأ الشغل.</p>
+        </div>
+        <div class="why a-pink">
+          <h3>من موبايلك على طول</h3>
+          <p>البوت شغال جوه تليجرام، والطباعة والتصميم على واتساب، من غير تطبيقات جديدة.</p>
         </div>
       </div>
     </div>
@@ -469,38 +547,51 @@ h1{line-height:1.46}
         <p>الأسئلة اللي بتتكرر على بوت كويرو وعلى خدمات المكتب.</p>
       </div>
       <div class="faq">
-      <details open>
-        <summary>إيه بوت حل منصة كويرو بتاع مكتب الأنصاري؟</summary>
-        <p class="answer">بوت تليجرام بيوصلك بمكتب الأنصاري للخدمات الرقمية، ومخصوص لحل منصة كويرو التعليمية. بتفتحه من اللينك، بتبعت اللي محتاجه، وبتكمل معانا على طول من غير ما تنزل أي تطبيق.</p>
-      </details>
-      <details>
-        <summary>البوت بيخدم أنهي صفوف؟</summary>
-        <p class="answer">أولى ثانوي، وتانية ثانوي، والثانوي الفني، ومدارس اللغات.</p>
-      </details>
-      <details>
-        <summary>أنهي مواد على منصة كويرو بتشتغلوا عليها؟</summary>
-        <p class="answer">من ضمن المواد اللي بنشتغل عليها: Python، و JavaScript، والثقافة المالية SPX. ابعت لنا صفك والمادة على البوت، وهنأكدلك إننا بنشتغل عليها.</p>
-      </details>
-      <details>
-        <summary>إزاي أبدأ؟</summary>
-        <p class="answer">افتح بوت كويرو من <a href="https://t.me/AnsaryOffice_QUREO_bot" rel="noopener" dir="ltr">https://t.me/AnsaryOffice_QUREO_bot</a> وابعت رسالة فيها اسمك، وصفك، والمادة اللي محتاجها. هنرد عليك بخطوات الشغل.</p>
-      </details>
-      <details>
-        <summary>فيه محاولة مجانية؟</summary>
-        <p class="answer">أيوه، فيه محاولة مجانية تجرب بيها البوت قبل ما تكمل. اطلبها من البوت نفسه.</p>
-      </details>
-      <details>
-        <summary>الدرجة الكاملة 100% مضمونة؟</summary>
-        <p class="answer">هدفنا إنك توصل للدرجة الكاملة 100%، وبنمشي معاك خطوة بخطوة لحد ما توصلها. الدرجة في الآخر بتتحسب على شغلك والتزامك معانا، فمفيش حد يقدر يوعدك بدرجة من غير شغل.</p>
-      </details>
-      <details>
-        <summary>البوت بيشتغل على الموبايل؟</summary>
-        <p class="answer">أيوه. البوت شغال جوه تليجرام، فبيشتغل على أي موبايل من غير ما تنزل تطبيق جديد.</p>
-      </details>
-      <details>
-        <summary>مكتب الأنصاري بيقدم إيه غير حل المنصات؟</summary>
-        <p class="answer">خدمات الطباعة وتجهيز الملفات، وخدمات الوكالة الإلكترونية. الطباعة وتجهيز الملفات بتتفق عليها على واتساب أو تليفون على 01113487199، والوكالة الإلكترونية من نفس بوت المكتب على تليجرام.</p>
-      </details>
+        <details open>
+          <summary>إيه بوت حل منصة كويرو بتاع مكتب الأنصاري؟</summary>
+          <p class="answer">بوت تليجرام بيوصلك بمكتب الأنصاري للخدمات الرقمية، ومخصوص لحل منصة كويرو التعليمية. بتفتحه من اللينك، بتبعت اللي محتاجه، وبتكمل معانا على طول من غير ما تنزل أي تطبيق.</p>
+        </details>
+        <details>
+          <summary>البوت بيخدم أنهي صفوف؟</summary>
+          <p class="answer">أولى ثانوي، وتانية ثانوي، والثانوي الفني، ومدارس اللغات.</p>
+        </details>
+        <details>
+          <summary>أنهي مواد على منصة كويرو بتشتغلوا عليها؟</summary>
+          <p class="answer">من ضمن المواد اللي بنشتغل عليها: Python، و JavaScript، والثقافة المالية SPX. ابعت لنا صفك والمادة على البوت، وهنأكدلك إننا بنشتغل عليها.</p>
+        </details>
+        <details>
+          <summary>إزاي أبدأ؟</summary>
+          <p class="answer">افتح بوت كويرو من <a href="https://t.me/AnsaryOffice_QUREO_bot" rel="noopener" dir="ltr">https://t.me/AnsaryOffice_QUREO_bot</a> وابعت رسالة فيها اسمك، وصفك، والمادة اللي محتاجها. هنرد عليك بخطوات الشغل.</p>
+        </details>
+        <details>
+          <summary>فيه محاولة مجانية؟</summary>
+          <p class="answer">أيوه، فيه محاولة مجانية تجرب بيها البوت قبل ما تكمل. اطلبها من البوت نفسه.</p>
+        </details>
+        <details>
+          <summary>الدرجة الكاملة 100% مضمونة؟</summary>
+          <p class="answer">هدفنا إنك توصل للدرجة الكاملة 100%، وبنمشي معاك خطوة بخطوة لحد ما توصلها. الدرجة في الآخر بتتحسب على شغلك والتزامك معانا، فمفيش حد يقدر يوعدك بدرجة من غير شغل.</p>
+        </details>
+        <details>
+          <summary>البوت بيشتغل على الموبايل؟</summary>
+          <p class="answer">أيوه. البوت شغال جوه تليجرام، فبيشتغل على أي موبايل من غير ما تنزل تطبيق جديد.</p>
+        </details>
+        <details>
+          <summary>مكتب الأنصاري بيقدم إيه غير حل المنصات؟</summary>
+          <p class="answer">خدمات الطباعة وتجهيز الملفات، وخدمات الوكالة الإلكترونية. الطباعة وتجهيز الملفات بتتفق عليها على واتساب أو تليفون على 01113487199، والوكالة الإلكترونية من نفس بوت المكتب على تليجرام.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="final-cta">
+        <h2>جاهز تبدأ؟</h2>
+        <p>افتح بوت كويرو وابدأ بمحاولة مجانية، أو ابعتلنا طلبك على واتساب وهنرد عليك بالخطوات.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://t.me/AnsaryOffice_QUREO_bot" rel="noopener">افتح بوت كويرو</a>
+          <a class="btn btn-amber" href="https://wa.me/201113487199" rel="noopener">كلمنا واتساب</a>
+        </div>
       </div>
     </div>
   </section>
@@ -511,10 +602,8 @@ h1{line-height:1.46}
   <div class="wrap">
     <div class="footer-grid">
       <div>
-        <img class="footer-logo" src="logo-full.png" alt="مكتب الأنصاري للخدمات الرقمية, Ansary Office" width="172" height="219">
-        <p class="footer-about">
-          حل منصة كويرو Qureo و SPX، وخدمات الطباعة وتجهيز الملفات، وخدمات الوكالة الإلكترونية، كلها من مكتب واحد، على تليجرام وواتساب.
-        </p>
+        <img class="footer-logo" src="logo-full.png" alt="مكتب الأنصاري للخدمات الرقمية، Ansary Office" width="150" height="191" loading="lazy">
+        <p class="footer-about">حل منصة كويرو <span class="latin">Qureo</span> و <span class="latin">SPX</span>، وطباعة وتجهيز ملفات، وخدمات إلكترونية وحكومية، وتصميم وميديا، ودفع فواتير واشتراكات، كلها من مكتب واحد على تليجرام وواتساب.</p>
         <p class="footer-contact">
           <a href="tel:+201113487199" dir="ltr">01113487199</a>
           <span class="sep">•</span>
@@ -522,13 +611,21 @@ h1{line-height:1.46}
           <span class="sep">•</span>
           <span>اتصال ورسائل</span>
         </p>
-        <!-- العنوان: لو حبيت تضيف عنوان المكتب، ضيفه هنا في سطر تحت الرقم. -->
       </div>
       <ul class="footer-links">
-        <li><b>الخدمات</b></li>
+        <li class="head">ابدأ من هنا</li>
         <li><a href="https://t.me/AnsaryOffice_QUREO_bot" rel="noopener">بوت المكتب (كويرو والوكالة)</a></li>
         <li><a href="https://wa.me/201113487199" rel="noopener">واتساب: 01113487199</a></li>
         <li><a href="https://t.me/AnsaryOffice_Services" rel="noopener">قناة التليجرام</a></li>
+        <li><a href="tel:+201113487199">اتصال: 01113487199</a></li>
+      </ul>
+      <ul class="footer-links">
+        <li class="head">الخدمات</li>
+        <li><a href="#qureo">حل Qureo و SPX</a></li>
+        <li><a href="#services">طباعة وتجهيز ملفات</a></li>
+        <li><a href="#services">وكالة إلكترونية وحكومية</a></li>
+        <li><a href="#services">تصميم وميديا وتسويق</a></li>
+        <li><a href="#faq">أسئلة شائعة</a></li>
       </ul>
     </div>
     <div class="footer-bottom">
@@ -537,5 +634,12 @@ h1{line-height:1.46}
     </div>
   </div>
 </footer>
+
+<nav class="mobile-bar" aria-label="إجراءات سريعة">
+  <a class="mb-bot" href="https://t.me/AnsaryOffice_QUREO_bot" rel="noopener">بوت كويرو</a>
+  <a class="mb-wa" href="https://wa.me/201113487199" rel="noopener">واتساب</a>
+  <a class="mb-call" href="tel:+201113487199">اتصال</a>
+</nav>
+
 </body>
 </html>
