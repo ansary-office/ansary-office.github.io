@@ -236,3 +236,129 @@ body,h1,h2,h3,h4,p,li,span,a,div,section,article,header,footer,nav,figure,figcap
 ul,ol{padding-inline-start:1.2em;padding-inline-end:0}
 input,textarea,select{direction:rtl;text-align:right}
 .latin{direction:ltr;unicode-bidi:isolate}
+
+/* ===== شكل ناعم (Neumorphic) بألوان وخطوط مكتب الأنصاري — تصحيح محمد 2026-12-29 =====
+   الألوان والخطوط والشعار كما هي من هوية المكتب الداكنة؛ النيومورفيزم شكل فقط:
+   أسطح بارزة وغائرة بظلال إضاءة داكنة، حواف كبيرة، أيقونات في أقراص ناعمة،
+   وأزرار وبطاقات تنضغط بحركة ناعمة. */
+:root{
+  --neu-dark:rgba(0,0,0,.58);
+  --neu-light:rgba(148,184,235,.13);
+  --raise:9px 9px 20px var(--neu-dark),-7px -7px 16px var(--neu-light);
+  --raise-sm:5px 5px 12px var(--neu-dark),-4px -4px 10px var(--neu-light);
+  --raise-lg:15px 15px 32px var(--neu-dark),-11px -11px 24px var(--neu-light);
+  --inset:inset 6px 6px 13px rgba(0,0,0,.55),inset -5px -5px 11px rgba(148,184,235,.10);
+  --inset-sm:inset 3px 3px 8px rgba(0,0,0,.55),inset -3px -3px 7px rgba(148,184,235,.10);
+  --pink:#F472B6; /* أفتح قليلًا لتباين فوق 4.5 على السطح الداكن */
+}
+html,body{direction:rtl !important;background:var(--bg)}
+body{color:var(--text)}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.skip{background:var(--surface2);color:#fff;border:0;box-shadow:var(--raise-sm);border-radius:999px}
+
+/* الشعار كما سلّمه محمد: واضح وكبير، داخل إطار ناعم بارز من غير تبهيت أو إعادة رسم */
+.logo-crop{background:var(--surface);box-shadow:var(--raise);padding:10px}
+.logo-crop img{border-radius:18px;filter:saturate(1.08) contrast(1.04) brightness(1.03)}
+.logo-header{border-radius:20px;padding:6px}.logo-header img{border-radius:14px}
+.logo-hero{border-radius:42px;padding:16px;box-shadow:var(--raise-lg)}
+.logo-hero img{border-radius:30px}
+.logo-page{border-radius:38px;padding:14px;box-shadow:var(--raise-lg)}
+.logo-page img{border-radius:26px}
+.logo-footer{border-radius:34px;padding:12px}.logo-footer img{border-radius:24px}
+
+/* هيدر داكن ناعم */
+.site-header{background:rgba(13,18,25,.94);border-bottom:0;
+  box-shadow:0 12px 28px rgba(0,0,0,.45)}
+.main-nav a{transition:box-shadow .25s ease,color .25s ease,background .25s ease}
+.main-nav a:hover,.main-nav a[aria-current="page"]{color:#fff;background:var(--bg);box-shadow:var(--inset-sm)}
+
+/* أزرار بارزة تنضغط لغائرة، بألوان الهوية */
+.btn{border:0;box-shadow:var(--raise-sm);
+  transition:box-shadow .25s ease,transform .25s ease,background .25s ease}
+.btn:hover{transform:translateY(-2px);
+  box-shadow:8px 8px 18px var(--neu-dark),-6px -6px 14px var(--neu-light)}
+.btn:active{transform:translateY(0);box-shadow:var(--inset-sm)}
+.btn-primary{background:linear-gradient(145deg,#2B6BEE,#1D4ED8);color:#fff}
+.btn-primary:hover{background:linear-gradient(145deg,#2B6BEE,#1D4ED8)}
+.btn-amber{background:linear-gradient(145deg,#FFC21F,#F5B301);color:var(--bg)}
+.btn-amber:hover{background:linear-gradient(145deg,#FFC21F,#F5B301)}
+.btn-ghost{background:var(--surface);color:#fff;border:0}
+.btn-ghost:hover{background:var(--surface);border:0;color:var(--cyan)}
+
+/* هيرو ووسوم غائرة */
+.eyebrow{background:var(--bg);border:0;box-shadow:var(--inset-sm);color:var(--cyan);padding:9px 18px}
+.trust{border:0;background:var(--bg);padding-block:12px}
+.trust ul{background:var(--surface);box-shadow:var(--inset);border-radius:999px;
+  padding:16px 26px}
+.trust svg{stroke:var(--cyan)}
+
+/* أقسام وبطاقات بارزة، أيقونات في أقراص غائرة ناعمة بلون القسم */
+.section.alt{background:var(--bg-deep);border:0}
+.card{background:linear-gradient(145deg,var(--surface2),var(--surface));border:0;
+  border-radius:30px;box-shadow:var(--raise);
+  transition:box-shadow .3s ease,transform .3s ease}
+.card:hover{transform:translateY(-4px);border:0;
+  box-shadow:13px 13px 28px var(--neu-dark),-10px -10px 22px var(--neu-light)}
+.card:active{box-shadow:var(--inset)}
+.card .icon{width:60px;height:60px;border-radius:50%;background:var(--bg);
+  box-shadow:var(--inset-sm);color:var(--accent,var(--cyan))}
+.card .tags li{border:0;background:var(--bg);box-shadow:var(--inset-sm);padding:5px 13px}
+.card.featured{border:0;box-shadow:var(--raise-lg)}
+
+/* خطوات: بطاقات بارزة وأرقام في أقراص بارزة */
+.step-card{background:linear-gradient(145deg,var(--surface2),var(--surface));border:0;
+  border-radius:30px;box-shadow:var(--raise);
+  transition:box-shadow .3s ease,transform .3s ease}
+.step-card:hover{transform:translateY(-4px)}
+.step-card::before{background:var(--bg);color:var(--amber);box-shadow:var(--raise-sm);
+  width:48px;height:48px}
+.steps li::before{background:var(--bg);color:var(--amber);box-shadow:var(--raise-sm)}
+
+/* كويرو: لوحة بارزة وشرائح وتجربة غائرة */
+.qureo{background:linear-gradient(145deg,var(--surface2),var(--surface));border:0;
+  border-radius:38px;box-shadow:var(--raise-lg)}
+.chips li{border:0;background:var(--bg);box-shadow:var(--inset-sm);color:#D9F6FD;padding:7px 16px}
+.trial{background:var(--bg);border:0;border-radius:24px;box-shadow:var(--inset);color:#D8FBE3}
+
+/* ليه إحنا: بطاقات ناعمة بدل الخط الجانبي */
+.why{background:linear-gradient(145deg,var(--surface2),var(--surface));border:0;
+  border-radius:30px;box-shadow:var(--raise);padding:24px}
+
+/* أسئلة شائعة: بارزة، والمفتوحة غائرة، وعلامة + في قرص ناعم */
+details{background:linear-gradient(145deg,var(--surface2),var(--surface));border:0;
+  border-radius:26px;box-shadow:var(--raise-sm);transition:box-shadow .3s ease}
+details[open]{border:0;box-shadow:var(--inset)}
+summary::after{color:var(--cyan);width:42px;height:42px;display:grid;place-items:center;
+  border-radius:50%;background:var(--bg);box-shadow:var(--raise-sm);
+  transition:box-shadow .25s ease}
+details[open] summary::after{box-shadow:var(--inset-sm)}
+
+/* دعوة أخيرة وفوتر */
+.final-cta{background:linear-gradient(145deg,var(--surface2),var(--surface));border:0;
+  border-radius:38px;box-shadow:var(--raise-lg)}
+.site-footer{background:var(--bg-deep);border-top:0;box-shadow:0 -14px 30px rgba(0,0,0,.45)}
+.footer-links a{transition:box-shadow .25s ease,color .25s ease;border-radius:999px;padding-inline:14px}
+.footer-links a:hover{color:#fff;box-shadow:var(--inset-sm);text-decoration:none}
+.footer-bottom{border-top:0;box-shadow:var(--inset-sm);border-radius:22px;padding:16px 20px}
+
+/* شريط موبايل داكن بأزرار بارزة تنضغط */
+@media(max-width:1019px){
+  .mobile-bar{background:rgba(8,12,18,.97);border-top:0;
+    box-shadow:0 -12px 28px rgba(0,0,0,.5);gap:8px}
+  .mobile-bar a{color:#fff;background:var(--surface);box-shadow:var(--raise-sm);
+    border-radius:18px;transition:box-shadow .25s ease}
+  .mobile-bar a:active{box-shadow:var(--inset-sm)}
+  .mobile-bar .mb-bot{background:linear-gradient(145deg,#2B6BEE,#1D4ED8);color:#fff}
+  .mobile-bar .mb-wa{background:linear-gradient(145deg,#FFC21F,#F5B301);color:var(--bg);margin-inline:0}
+  .mobile-bar .mb-call{border:0}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition:none!important;animation:none!important}
+  .btn:hover,.card:hover,.step-card:hover{transform:none}
+}
+/* إعادة تأكيد الاتجاه: كل حاجة من اليمين للشمال */
+html,body{direction:rtl !important;text-align:right}
+body,h1,h2,h3,h4,p,li,span,a,div,section,article,header,footer,nav,figure,figcaption,summary{text-align:right}
+.section-head,.final-cta,.hero-figure{text-align:right}
+.hero-figure figcaption,.brand-text span{direction:rtl;text-align:right}
+.latin{direction:ltr;unicode-bidi:isolate}
