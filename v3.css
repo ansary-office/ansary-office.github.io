@@ -109,3 +109,11 @@ video{border-radius:18px;background:#080C12;box-shadow:0 18px 44px rgba(0,0,0,.3
 .guide-steps>li:last-child::after{display:none}
 @media(max-width:640px){.guide-steps>li{padding:92px 20px 22px;font-size:22px}.guide-steps>li::before{width:56px;height:56px;font-size:30px;top:18px;inset-inline-start:18px}.guide-steps>li::after{inset-inline-start:45px;top:84px}}
 @media(prefers-reduced-motion:reduce){.guide-steps>li{transition:none}.guide-steps>li:hover{transform:none}}
+
+/* Services catalog */
+.svc-banner{padding:20px 24px;border:1px solid rgba(245,179,1,.45);border-radius:22px;background:linear-gradient(145deg,rgba(245,179,1,.12),rgba(34,211,238,.08));font-size:clamp(18px,2.2vw,21px);line-height:1.9;color:#fff;box-shadow:0 18px 44px rgba(0,0,0,.32),0 0 26px rgba(245,179,1,.12)}
+.svc-banner strong{color:#FFE08A;text-shadow:0 0 12px rgba(245,179,1,.65)}
+.svc-count{margin:16px 4px 0;color:var(--muted);font-size:17px}
+.svc-section{padding-top:34px}
+.svc-card .svc-price{margin-top:auto;padding-top:14px;font-family:var(--font-ui);font-weight:800;font-size:clamp(19px,2.2vw,23px);line-height:1.7;color:#FFE08A;text-shadow:0 0 10px rgba(245,179,1,.55),0 0 26px rgba(249,115,22,.35)}
+.svc-card{display:flex;flex-direction:column}
