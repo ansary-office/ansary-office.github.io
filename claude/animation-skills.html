@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0D1219">
+<title>أنيميشن بأمر واحد مع Claude — مهارات أنيميشن بستة أوامر | مكتب الأنصاري</title>
+<meta name="description" content="دليل أنيميشن بأمر واحد مع Claude — مهارات أنيميشن بستة أوامر كامل عند مكتب الأنصاري: أدوات وخطوات وبرومبت جاهز.">
+<link rel="canonical" href="https://ansary-office.pages.dev/claude/animation-skills.html">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lateef&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fonts.css"><link rel="stylesheet" href="../site.css"><link rel="stylesheet" href="../icons.css"><link rel="stylesheet" href="../v3.css">
+<style>
+.guide{max-width:880px;margin-inline:auto}
+.guide h2{font-size:30px;margin:38px 0 12px;color:#fff}
+.guide p,.guide li{color:var(--muted)}
+.guide ol,.guide ul{padding-inline-start:24px;display:grid;gap:10px}
+.tool-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.tool{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:16px}
+.tool b{font-family:var(--font-ui)}
+.prompt-box{background:#0a0f16;border:1px solid var(--cyan);border-radius:16px;padding:18px;white-space:pre-wrap;font-family:var(--font-ui);font-size:17px;line-height:1.9;color:#e8f6ff}
+.copy-btn{margin-top:12px;cursor:pointer}
+.result{background:var(--surface2);border-inline-start:4px solid var(--green);border-radius:12px;padding:16px}
+.guide-nav{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:44px}
+</style></head><body class="v3">
+<a class="skip" href="#main">تخطى إلى المحتوى</a>
+<header class="site-header"><div class="wrap header-inner">
+<a class="brand" href="../index.html" aria-label="مكتب الأنصاري للخدمات الرقمية">
+<span class="logo-crop logo-header"><img src="../logo-full.png" alt="" width="64" height="64"></span>
+<span class="brand-text"><b>مكتب الأنصاري</b><span>ANSARY OFFICE</span></span></a>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="فتح القائمة"><span></span><span></span><span></span></button>
+    <nav class="main-nav" id="main-nav" aria-label="التنقل الرئيسي">
+      <ul>
+        <li><a href="../index.html">الرئيسية</a></li>
+        <li class="has-dropdown nav-current">
+          <button class="nav-drop-btn" type="button" aria-expanded="false" aria-haspopup="true"><span class="nav-ai-label">الذكاء الاصطناعي<small dir="ltr">AI</small></span><span class="nav-caret" aria-hidden="true"></span></button>
+          <ul class="dropdown-menu">
+            <li><a href="../ai-tools.html">أدوات AI</a></li>
+            <li><a href="../subscriptions.html">تفعيل اشتراكات</a></li>
+            <li><a href="../skills.html"><span dir="ltr">Skills</span></a></li>
+            <li><a href="../claude.html" aria-current="page"><span dir="ltr">Claude</span></a></li>
+          </ul>
+        </li>
+        <li><a href="../index.html#services">الخدمات</a></li>
+        <li><a href="../apps.html">مواقع وتطبيقات</a></li>
+        <li class="has-dropdown">
+          <button class="nav-drop-btn" type="button" aria-expanded="false" aria-haspopup="true">الطلبة<span class="nav-caret" aria-hidden="true"></span></button>
+          <ul class="dropdown-menu">
+            <li><a href="../qureo.html">حل منصة البرمجة Qureo وSPX</a></li>
+            <li><a href="../index.html#students">خدمات الطلبة والمعلمين</a></li>
+          </ul>
+        </li>
+        <li><a href="../index.html#faq">الأسئلة</a></li>
+        <li><a href="../index.html#contact">التواصل</a></li>
+      </ul>
+    </nav>
+<a class="btn btn-amber btn-small header-cta" href="https://wa.me/201113487199?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%20%D9%85%D9%86%20%D9%85%D9%83%D8%AA%D8%A8%20%D8%A7%D9%84%D8%A3%D9%86%D8%B5%D8%A7%D8%B1%D9%8A." rel="noopener" aria-label="كلمنا واتساب" title="كلمنا واتساب"></a>
+    <a class="btn btn-telegram btn-small header-cta-telegram" href="https://t.me/AnsaryOffice_Services" rel="noopener" aria-label="كلمنا تليجرام" title="كلمنا تليجرام"></a>
+</div></header>
+
+<main id="main"><section class="hero"><div class="wrap hero-inner"><div>
+<p class="breadcrumb">الرئيسية ← الذكاء الاصطناعي AI ← <a href="../claude.html">Claude</a> ← أنيميشن وموشن</p>
+<p class="eyebrow">دليل #25 · أنيميشن وموشن</p>
+<h1>أنيميشن بأمر واحد مع Claude — مهارات أنيميشن بستة أوامر</h1>
+<div class="cta-row"><a class="btn btn-amber" href="https://wa.me/201113487199" rel="noopener">كلمنا واتساب</a><a class="btn btn-ghost" href="../claude.html">كل الأدلة</a></div>
+</div><div class="hero-figure"><span class="logo-crop logo-page"><img src="../logo-full.png" alt="مكتب الأنصاري" width="340" height="340"></span></div>
+</div></section>
+<section class="section"><div class="wrap guide">
+<p>بدل ما تبدأ كل فيديو من صفحة فاضية، تقدر تبني لنفسك ست مهارات أنيميشن جاهزة تستدعيها بأمر واحد داخل Claude Code: شرح ثلاثي الأبعاد، جرافيك بسيط، شخصيات عصوية، تفكيك منتج، خريطة ومسار، ورسم بياني متحرك. كل مهارة عبارة عن ملف تعليمات واضح يحدد الأسلوب، الأبعاد، مدة المشاهد، طريقة التصدير، وقواعد الجودة، فتتحول الفكرة القصيرة إلى مشروع منظم بدل سلسلة أوامر متكررة.
+
+قوة الفكرة مش في الأمر نفسه، لكن في تثبيت قراراتك مرة واحدة: هوية الألوان، الخط، إيقاع الحركة، وحجم النص على الشاشة. بعد كده كل طلب جديد يرث نفس الذوق، وتراجع الناتج على معايير ثابتة، فتقل التعديلات ويطلع شغلك بهوية موحدة مهما اختلف الموضوع.</p>
+<h2>الأدوات اللي هتحتاجها</h2><div class="tool-grid"><div class="tool"><b><a href="https://claude.ai" target="_blank" rel="noopener">Claude Code</a></b><p>تنفيذ الأوامر وبناء ملفات المشروع والمهارات من الطرفية</p></div><div class="tool"><b><a href="https://github.com" target="_blank" rel="noopener">GitHub</a></b><p>حفظ مهارات الأنيميشن وإصداراتها ومشاركتها بين الأجهزة</p></div></div>
+<h2>الخطوات بالترتيب</h2><ol><li>حدد الستة أنماط في جدول بسيط قبل أي كود: لكل نمط اكتب الغرض، المقاس الافتراضي، المدة النموذجية، ومثال لطلب حقيقي، عشان ما تتداخلش المهارة الواحدة مع غيرها.</li><li>أنشئ مجلدًا لكل مهارة فيه ملف تعليمات رئيسي يشرح متى تُستخدم، المدخلات المطلوبة منك، المخرجات المتوقعة، وما يجب تجنبه مثل النصوص الصغيرة أو الحركة المبالغ فيها.</li><li>ثبّت قواعد مشتركة في ملف واحد: لوحة الألوان، الخطوط، هوامش الأمان، سرعة الانتقالات، ونسبة الأبعاد، واجعل كل مهارة تشير إليه بدل تكرار القيم في كل مكان.</li><li>اكتب لكل مهارة قالب مشاهد جاهزًا: بداية تجذب الانتباه، بناء تدريجي للمعلومة، لحظة ذروة بصرية، وخاتمة فيها خلاصة أو دعوة لاتخاذ إجراء، مع توقيت تقريبي لكل جزء.</li><li>جرّب كل أمر على موضوع صغير واحد أولًا، وصدّر نسخة معاينة قصيرة، ثم راجع وضوح النص وسلاسة الحركة وتزامن التعليق قبل ما تعتمد المهارة للشغل الفعلي.</li><li>احفظ المهارات في مستودع GitHub خاص أو عام حسب رغبتك، ووثّق كل تعديل بسطر يوضح سببه، عشان تقدر ترجع لأي نسخة ناجحة وتطوّر الذوق تدريجيًا من غير ما تضيع.</li></ol>
+<h2>برومبت جاهز للنسخ</h2>
+<div class="prompt-box" id="prompt">أنت مخرج أنيميشن يعمل معي داخل مشروعي. ابنِ لي ست مهارات قابلة لإعادة الاستخدام بأوامر قصيرة: شرح ثلاثي الأبعاد، جرافيك بسيط، شخصيات عصوية، تفكيك منتج، خريطة ومسار، ورسم بياني متحرك. لكل مهارة اكتب: متى تُستخدم، المدخلات التي تحتاجها مني، بنية المشاهد بالتوقيت، قواعد الألوان والخط والحركة، ومقاس التصدير الافتراضي 1080×1920. اجعل النص على الشاشة قصيرًا وكبيرًا، والحركة هادفة لا استعراضية. ابدأ بخطة المجلدات والملفات، ثم نفّذ مهارة واحدة كنموذج وانتظر ملاحظاتي قبل إكمال الباقي. الموضوع التجريبي الأول: [اكتب موضوعك هنا].</div>
+<button class="btn btn-amber copy-btn" type="button" onclick="navigator.clipboard.writeText(document.getElementById('prompt').innerText);this.textContent='اتنسخ ✅'">انسخ البرومبت</button>
+<h2>نصايح وتحذيرات</h2><ul><li>ابدأ بمهارة واحدة تتقنها بدل الستة دفعة واحدة، ثم انسخ بنيتها لباقي الأنماط.</li><li>اكتب أمثلة لطلبات جيدة وأخرى مرفوضة داخل كل مهارة، فالأمثلة تعلّم النموذج أسرع من الشرح النظري.</li><li>ثبّت مدة افتراضية قصيرة لكل نمط، لأن الأنيميشن القصير أسهل في المراجعة وأقوى في الانتشار.</li><li>راجع الناتج على شاشة هاتف فعليًا، فما يبدو واضحًا على الحاسوب قد يختفي على الشاشة الصغيرة.</li></ul>
+<h2>النتيجة اللي هتوصلها</h2><div class="result"><p>ست مهارات أنيميشن جاهزة تستدعي أي واحدة منها بأمر قصير، فتتحول فكرتك إلى مشاهد منظمة بهوية بصرية ثابتة وقابلة للتصدير، مع تقليل وقت الإعداد في كل فيديو جديد.</p></div>
+<div class="guide-nav"><a class="btn btn-ghost" href="../claude.html">← كل أدلة Claude</a><a class="btn btn-amber" href="stickman.html">الدليل التالي: أنيميشن Stickman مع Claude — مقاطع قصيرة بشخصيات عصوية →</a></div>
+</div></section></main>
+<footer class="site-footer"><div class="wrap"><div class="footer-grid">
+<div>
+<div class="logo-crop logo-footer"><img src="../logo-full.png" alt="مكتب الأنصاري للخدمات الرقمية، Ansary Office" width="176" height="176" loading="lazy"></div>
+<p class="footer-about">اشتراكات ذكاء اصطناعي وخدمات دولية، طباعة وتجهيز ملفات، تصميم وميديا، تسويق وإعلانات، خدمات إلكترونية، ودعم منصة كويرو للطلبة، كلها من مكتب واحد.</p>
+<p class="footer-contact">للطلب والاستفسار، كلمنا من روابط التواصل التالية.</p>
+</div>
+<ul class="footer-links"><li class="head">أقسام الموقع</li>
+<li><a href="../index.html">الرئيسية</a></li><li><a href="../skills.html"><span dir="ltr">Skills</span></a></li>
+            <li><a href="../claude.html" aria-current="page"><span dir="ltr">Claude</span></a></li><li><a href="../subscriptions.html">تفعيل اشتراكات</a></li>
+<li><a href="../ai-tools.html">أدوات AI</a></li><li><a href="../apps.html">مواقع وتطبيقات</a></li><li><a href="../qureo.html">منصة Qureo</a></li>
+<li><a href="../index.html#faq">الأسئلة الشائعة</a></li></ul>
+<ul class="footer-links"><li class="head">ابدأ من هنا</li>
+<li><a href="https://wa.me/201113487199?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%20%D9%85%D9%86%20%D9%85%D9%83%D8%AA%D8%A8%20%D8%A7%D9%84%D8%A3%D9%86%D8%B5%D8%A7%D8%B1%D9%8A." rel="noopener">كلمنا واتساب: 01113487199</a></li>
+
+<li><a href="https://t.me/AnsaryOffice_Services" rel="noopener">كلمنا تليجرام</a></li>
+<li><a href="tel:+201113487199">اتصال: 01113487199</a></li></ul>
+</div>
+<div class="footer-bottom"><span><span dir="ltr">© 2026</span> مكتب الأنصاري للخدمات الرقمية. جميع الحقوق محفوظة.</span><span dir="ltr">https://ansary-office.github.io/</span></div>
+</div></footer>
+<nav class="mobile-bar" aria-label="إجراءات سريعة">
+<a class="mb-telegram" href="https://t.me/AnsaryOffice_Services" rel="noopener">كلمنا تليجرام</a>
+<a class="mb-wa" href="https://wa.me/201113487199?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%20%D9%85%D9%86%20%D9%85%D9%83%D8%AA%D8%A8%20%D8%A7%D9%84%D8%A3%D9%86%D8%B5%D8%A7%D8%B1%D9%8A." rel="noopener">كلمنا واتساب</a>
+<a class="mb-call" href="tel:+201113487199">اتصال</a></nav>
+<script src="../v3.js" defer></script>
+</body></html>
