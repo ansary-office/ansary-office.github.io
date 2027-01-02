@@ -31,12 +31,13 @@ body{background:radial-gradient(900px 500px at 85% -10%,rgba(37,99,235,.28),tran
 .acc-name-en{font-family:var(--font-ui);font-weight:800;letter-spacing:.14em;font-size:15px;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;margin-top:2px}
 .acc-sub{font-size:22px;color:var(--muted);margin-top:6px}
 .acc-sec{margin-top:30px}
-.acc-sec h2{font-size:22px;display:flex;align-items:center;gap:10px;margin-bottom:14px}
-.acc-sec h2::after{content:"";flex:1;height:2px;border-radius:2px;background:var(--grad);opacity:.55}
-.acc-btn{display:flex;align-items:center;gap:14px;width:100%;min-height:68px;padding:12px 18px;margin-bottom:12px;border-radius:20px;border:1.5px solid var(--border);background:linear-gradient(145deg,rgba(27,36,51,.94),rgba(13,18,25,.96));color:#fff;text-decoration:none;font-family:var(--font-ui);font-size:20px;font-weight:800;line-height:1.5;box-shadow:0 12px 30px rgba(0,0,0,.38),inset 0 1px 0 rgba(255,255,255,.07);transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
+.acc-sec h2{font-size:24px;display:flex;align-items:center;justify-content:center;text-align:center;gap:12px;margin-bottom:14px}
+.acc-sec h2::before,.acc-sec h2::after{content:"";flex:1;height:2px;border-radius:2px;background:var(--grad);opacity:.55}
+.acc-btn{display:flex;align-items:center;justify-content:center;text-align:center;gap:14px;width:100%;min-height:68px;padding:12px 18px;margin-bottom:12px;border-radius:20px;border:1.5px solid var(--border);background:linear-gradient(145deg,rgba(27,36,51,.94),rgba(13,18,25,.96));color:#fff;text-decoration:none;font-family:var(--font-ui);font-size:20px;font-weight:800;line-height:1.5;box-shadow:0 12px 30px rgba(0,0,0,.38),inset 0 1px 0 rgba(255,255,255,.07);transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
 .acc-btn:active{transform:scale(.985)}
-.acc-btn .ic{flex:0 0 auto;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font-size:21px;color:#fff;text-shadow:0 0 10px rgba(255,255,255,.65)}
-.acc-btn .tx{flex:1;text-align:start}
+.acc-btn .ic{flex:0 0 auto;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:#fff;box-shadow:0 0 18px rgba(255,255,255,.25);overflow:hidden}
+.acc-btn .ic img{width:34px;height:34px;object-fit:contain;display:block}
+.acc-btn .tx{flex:0 1 auto;text-align:center}
 .acc-btn .tx small{display:block;font-size:15px;font-weight:700;color:var(--faint)}
 .acc-btn .go{flex:0 0 auto;color:var(--faint);font-size:22px}
 .b-fb{border-color:rgba(37,99,235,.55)} .b-fb .ic{background:radial-gradient(circle at 32% 28%,#60A5FA,#2563EB 65%,#1E3A8A);box-shadow:0 0 18px rgba(37,99,235,.65)}
@@ -46,7 +47,7 @@ body{background:radial-gradient(900px 500px at 85% -10%,rgba(37,99,235,.28),tran
 .b-pay{border-color:rgba(74,222,128,.5)} .b-pay .ic{background:radial-gradient(circle at 32% 28%,#86EFAC,#16A34A 65%,#14532D);box-shadow:0 0 18px rgba(74,222,128,.55)}
 .b-gold{border-color:rgba(245,179,1,.55)} .b-gold .ic{background:radial-gradient(circle at 32% 28%,#FDE68A,#F5B301 60%,#92400E);box-shadow:0 0 18px rgba(245,179,1,.6)}
 .b-violet{border-color:rgba(167,139,250,.55)} .b-violet .ic{background:radial-gradient(circle at 32% 28%,#C4B5FD,#7C3AED 65%,#312E81);box-shadow:0 0 18px rgba(167,139,250,.6)}
-.acc-copy-row{display:flex;gap:10px;margin-bottom:12px}
+.acc-copy-row{display:flex;justify-content:center;gap:10px;margin-bottom:12px}
 .acc-copy-row .acc-btn{margin-bottom:0;flex:1}
 .acc-copy{flex:0 0 auto;min-width:96px;border-radius:20px;border:1.5px solid rgba(245,179,1,.6);background:linear-gradient(145deg,rgba(60,44,8,.9),rgba(20,16,6,.95));color:#FFD34D;font-family:var(--font-ui);font-size:18px;font-weight:800;cursor:pointer;text-shadow:0 0 10px rgba(245,179,1,.7);box-shadow:0 12px 30px rgba(0,0,0,.38),0 0 16px rgba(245,179,1,.18)}
 .acc-copy.done{border-color:rgba(74,222,128,.7);color:#86EFAC;text-shadow:0 0 10px rgba(74,222,128,.8)}
@@ -70,43 +71,42 @@ body{background:radial-gradient(900px 500px at 85% -10%,rgba(37,99,235,.28),tran
 
   <section class="acc-sec" aria-label="سوشيال ميديا">
     <h2>سوشيال ميديا</h2>
-    <a class="acc-btn b-fb" href="https://www.facebook.com/ansaryoffice" target="_blank" rel="noopener"><span class="ic" aria-hidden="true">f</span><span class="tx">فيسبوك<small dir="ltr">@ansaryoffice</small></span><span class="go" aria-hidden="true">‹</span></a>
-    <a class="acc-btn b-ig" href="https://www.instagram.com/mohamedelansary.eg/" target="_blank" rel="noopener"><span class="ic" aria-hidden="true">◎</span><span class="tx">انستجرام<small dir="ltr">@mohamedelansary.eg</small></span><span class="go" aria-hidden="true">‹</span></a>
-    <a class="acc-btn b-yt" href="https://www.youtube.com/@AnsaryOffice" target="_blank" rel="noopener"><span class="ic" aria-hidden="true">▶</span><span class="tx">يوتيوب<small dir="ltr">@AnsaryOffice</small></span><span class="go" aria-hidden="true">‹</span></a>
-    <a class="acc-btn b-tt" href="https://www.tiktok.com/@ansaryoffice_egypt" target="_blank" rel="noopener"><span class="ic" aria-hidden="true">♪</span><span class="tx">تيك توك<small dir="ltr">@ansaryoffice_egypt</small></span><span class="go" aria-hidden="true">‹</span></a>
+    <a class="acc-btn b-fb" href="https://www.facebook.com/ansaryoffice" target="_blank" rel="noopener"><span class="ic" aria-hidden="true"><img src="https://cdn.simpleicons.org/facebook/1877F2" alt="" loading="lazy" width="34" height="34"></span><span class="tx">فيسبوك<small dir="ltr">@ansaryoffice</small></span></a>
+    <a class="acc-btn b-ig" href="https://www.instagram.com/mohamedelansary.eg/" target="_blank" rel="noopener"><span class="ic" aria-hidden="true"><img src="https://cdn.simpleicons.org/instagram/E4405F" alt="" loading="lazy" width="34" height="34"></span><span class="tx">انستجرام<small dir="ltr">@mohamedelansary.eg</small></span></a>
+    <a class="acc-btn b-yt" href="https://www.youtube.com/@AnsaryOffice" target="_blank" rel="noopener"><span class="ic" aria-hidden="true"><img src="https://cdn.simpleicons.org/youtube/FF0000" alt="" loading="lazy" width="34" height="34"></span><span class="tx">يوتيوب<small dir="ltr">@AnsaryOffice</small></span></a>
+    <a class="acc-btn b-tt" href="https://www.tiktok.com/@ansaryoffice_egypt" target="_blank" rel="noopener"><span class="ic" aria-hidden="true"><img src="https://cdn.simpleicons.org/tiktok/000000" alt="" loading="lazy" width="34" height="34"></span><span class="tx">تيك توك<small dir="ltr">@ansaryoffice_egypt</small></span></a>
   </section>
 
   <section class="acc-sec" aria-label="دفع محلي">
     <h2>دفع محلي</h2>
-    <a class="acc-btn b-pay" href="https://ipn.eg/S/ansarymisr/instapay/4MqKBP" target="_blank" rel="noopener"><span class="ic" aria-hidden="true">⚡</span><span class="tx">إنستاباي<small>InstaPay</small></span><span class="go" aria-hidden="true">‹</span></a>
-    <a class="acc-btn b-yt" href="http://vf.eg/vfcash?id=mt&amp;qrId=6dgNrt" target="_blank" rel="noopener"><span class="ic" aria-hidden="true">◉</span><span class="tx">فودافون كاش<small>Vodafone Cash</small></span><span class="go" aria-hidden="true">‹</span></a>
+    <a class="acc-btn b-pay" href="https://ipn.eg/S/ansarymisr/instapay/4MqKBP" target="_blank" rel="noopener"><span class="ic" aria-hidden="true"><img src="https://www.google.com/s2/favicons?domain=ipn.eg&sz=128" alt="" loading="lazy" width="34" height="34"></span><span class="tx">إنستاباي<small>InstaPay</small></span></a>
+    <a class="acc-btn b-yt" href="http://vf.eg/vfcash?id=mt&amp;qrId=6dgNrt" target="_blank" rel="noopener"><span class="ic" aria-hidden="true"><img src="https://cdn.simpleicons.org/vodafone/E60000" alt="" loading="lazy" width="34" height="34"></span><span class="tx">فودافون كاش<small>Vodafone Cash</small></span></a>
     <div class="acc-copy-row">
-      <div class="acc-btn b-pay"><span class="ic" aria-hidden="true">☎</span><span class="tx">اتصالات كاش<small class="acc-num" dir="ltr">01150871941</small></span></div>
+      <div class="acc-btn b-pay"><span class="ic" aria-hidden="true"><img src="https://www.google.com/s2/favicons?domain=etisalat.eg&sz=128" alt="" loading="lazy" width="34" height="34"></span><span class="tx">اتصالات كاش<small class="acc-num" dir="ltr">01150871941</small></span></div>
       <button class="acc-copy" type="button" data-copy="01150871941" aria-label="انسخ رقم اتصالات كاش">انسخ</button>
     </div>
   </section>
 
   <section class="acc-sec" aria-label="دفع دولي">
     <h2>دفع دولي</h2>
-    <a class="acc-btn b-fb" href="https://paypal.me/mohamedansary1999" target="_blank" rel="noopener"><span class="ic" aria-hidden="true">P</span><span class="tx">باي بال<small dir="ltr">paypal.me/mohamedansary1999</small></span><span class="go" aria-hidden="true">‹</span></a>
-    <a class="acc-btn b-violet" href="https://app.kast.xyz/kasttag/mohamedansary" target="_blank" rel="noopener"><span class="ic" aria-hidden="true">K</span><span class="tx"><span dir="ltr">KAST</span><small dir="ltr">@mohamedansary</small></span><span class="go" aria-hidden="true">‹</span></a>
+    <a class="acc-btn b-fb" href="https://paypal.me/mohamedansary1999" target="_blank" rel="noopener"><span class="ic" aria-hidden="true"><img src="https://cdn.simpleicons.org/paypal/003087" alt="" loading="lazy" width="34" height="34"></span><span class="tx">باي بال<small dir="ltr">paypal.me/mohamedansary1999</small></span></a>
+    <a class="acc-btn b-violet" href="https://app.kast.xyz/kasttag/mohamedansary" target="_blank" rel="noopener"><span class="ic" aria-hidden="true"><img src="https://www.google.com/s2/favicons?domain=kast.xyz&sz=128" alt="" loading="lazy" width="34" height="34"></span><span class="tx"><span dir="ltr">KAST</span><small dir="ltr">@mohamedansary</small></span></a>
     <div class="acc-copy-row">
-      <div class="acc-btn b-gold"><span class="ic" aria-hidden="true">◆</span><span class="tx">بينانس<small><span dir="ltr">Binance ID</span> <span class="acc-num" dir="ltr">1220456403</span></small></span></div>
+      <div class="acc-btn b-gold"><span class="ic" aria-hidden="true"><img src="https://cdn.simpleicons.org/binance/F0B90B" alt="" loading="lazy" width="34" height="34"></span><span class="tx">بينانس<small><span dir="ltr">Binance ID</span> <span class="acc-num" dir="ltr">1220456403</span></small></span></div>
       <button class="acc-copy" type="button" data-copy="1220456403" aria-label="انسخ معرف بينانس">انسخ</button>
     </div>
   </section>
 
   <section class="acc-sec" aria-label="تقييمات جوجل">
     <h2>تقييمات جوجل</h2>
-    <a class="acc-btn b-gold" href="https://g.page/r/Cfi57cD2lfUTEBM/review" target="_blank" rel="noopener"><span class="ic" aria-hidden="true">★</span><span class="tx">قيّمنا على جوجل<small>رأيك يهمنا</small></span><span class="go" aria-hidden="true">‹</span></a>
-    <a class="acc-btn b-pay" href="https://www.google.com/maps?cid=1438220543046040056" target="_blank" rel="noopener"><span class="ic" aria-hidden="true">⌖</span><span class="tx">اللوكيشن على المابس<small>زورنا في المكتب</small></span><span class="go" aria-hidden="true">‹</span></a>
+    <a class="acc-btn b-gold" href="https://g.page/r/Cfi57cD2lfUTEBM/review" target="_blank" rel="noopener"><span class="ic" aria-hidden="true"><img src="https://cdn.simpleicons.org/google/4285F4" alt="" loading="lazy" width="34" height="34"></span><span class="tx">قيّمنا على جوجل<small>رأيك يهمنا</small></span></a>
+    <a class="acc-btn b-pay" href="https://www.google.com/maps?cid=1438220543046040056" target="_blank" rel="noopener"><span class="ic" aria-hidden="true"><img src="https://cdn.simpleicons.org/googlemaps/4285F4" alt="" loading="lazy" width="34" height="34"></span><span class="tx">اللوكيشن على المابس<small>زورنا في المكتب</small></span></a>
   </section>
 
   <section class="acc-sec" aria-label="تواصل">
-    <h2>تواصل معانا</h2>
     <div class="acc-contact">
-      <a class="acc-btn b-wa" href="https://wa.me/201113487199" target="_blank" rel="noopener"><span class="tx">واتساب<small class="acc-num" dir="ltr">01113487199</small></span></a>
-      <a class="acc-btn b-call" href="tel:+201113487199"><span class="tx">اتصال<small class="acc-num" dir="ltr">01113487199</small></span></a>
+      <a class="acc-btn b-wa" href="https://wa.me/201113487199" target="_blank" rel="noopener"><span class="ic" aria-hidden="true"><img src="https://cdn.simpleicons.org/whatsapp/25D366" alt="" loading="lazy" width="34" height="34"></span><span class="tx">واتساب<small class="acc-num" dir="ltr">01113487199</small></span></a>
+      <a class="acc-btn b-call" href="tel:+201113487199"><span class="ic" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 24 24" fill="#0ea5e9" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.4 21 3 13.6 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.24.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2z"/></svg></span><span class="tx">اتصال<small class="acc-num" dir="ltr">01113487199</small></span></a>
     </div>
   </section>
 
